@@ -1,0 +1,500 @@
+{
+  "provenance": {
+    "script": "scripts/inspect_pa6_near_pairs.py",
+    "script_sha256": "8bfaf8903539d0af32d3c3b82558e8e99a4516633da5ca54d009ae853b5adde2",
+    "sources": [
+      {
+        "path": "analyses/pa6_pe_clustering_20261202/endpoints.csv",
+        "sha256": "9f78945a2b0a5db606d25b5145af59fa3f06ebfe383e531514be053022162c4a"
+      },
+      {
+        "path": "analyses/pa6_pe_clustering_20261202/input_manifest.json",
+        "sha256": "312c2d88076ffa0d4b063d961fa823c83ef15e20b53e77605b03697824e7be94"
+      },
+      {
+        "path": "analyses/pa6_pe_clustering_20261202/matching_witnesses.json",
+        "sha256": "85d20c2e13fa85d887ab533ebb220d5ebd20bb1fd507ebb93874b63eef6241ad"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0577/attempt_001/nylon6_0577/final_structure.cif",
+        "sha256": "9dbfea5583dca30a1e5105f1073db1394d1e7dbe4587e1be4ceab582665b3563"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1363/attempt_001/nylon6_1363/final_structure.cif",
+        "sha256": "7497aba75f441c49c31914c2889092a8f78b088035dc84fe24112a241967ae64"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2316/attempt_001/nylon6_2316/final_structure.cif",
+        "sha256": "fa2892e996f0310d050f9997a46e4fb651249a973cb9406e769458b43236fb2f"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4476/attempt_001/nylon6_4476/final_structure.cif",
+        "sha256": "fc7ca904a118beba2db6c7ba9ae29a36422d769bc0337fc476a4e72f1a314593"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/packing/packing_summary.csv",
+        "sha256": "b7d29b2f9b372518310f87ddaf5b827799e1980d085dcbf48cfa619f8a06fac0"
+      },
+      {
+        "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/pair_comparison.csv",
+        "sha256": "4edaf08c23b3f7b35b77e7b072db2d1520d94acfbffe03ac081c32f7380e8eac"
+      },
+      {
+        "path": "snapshot_pa6/scripts/validate_ordered.py",
+        "sha256": "092be56c3265dd809539dae69365ae5829be553e387b0375c0744d908a1bbc15"
+      }
+    ],
+    "libraries": {
+      "numpy": "2.4.3",
+      "pymatgen": "2026.10.24",
+      "pymatgen-core": "2026.10.31",
+      "matplotlib": "3.10.8"
+    },
+    "alignment": "Saved best-RMS global periodic mapping from the strict PE-style analysis; no new geometry optimization",
+    "hydrogen_bond_criterion": {
+      "max_N_O_A": 3.5,
+      "max_H_O_A": 2.6,
+      "min_N_H_O_deg": 120
+    },
+    "figure": {
+      "pair": [
+        "2316",
+        "4476"
+      ],
+      "projection": "Orthogonal projection onto the ac plane, viewed normal to ac along b*",
+      "crop_x_A": [
+        0,
+        9.43
+      ],
+      "crop_z_A": [
+        0,
+        8.73
+      ],
+      "atoms_shown": "Heavy atoms in part of one periodic hydrogen-bonded sheet; neighboring a/c images preserve boundary-crossing bonds",
+      "panel_A_scale": 1,
+      "panel_B_displacement_amplification": 10,
+      "panel_C_scope": "All 152 atoms using the original unamplified global mapping"
+    },
+    "limitations": [
+      "Near-identical packing and contact topology support a candidate-family grouping, but do not prove a shared relaxed minimum or energy basin."
+    ]
+  },
+  "pairs": [
+    {
+      "backbone_torsion_count": 56,
+      "maximum_backbone_torsion_change_deg": 1.3827928770271,
+      "rms_backbone_torsion_change_deg": 0.689039109860935,
+      "chain_centroid_translation_fraction_of_total_squared_displacement": 0.12784421924270364,
+      "pair": [
+        "2316",
+        "4476"
+      ],
+      "first_id": "4476",
+      "second_id": "2316",
+      "element_displacement": {
+        "C": {
+          "count": 48,
+          "rms_A": 0.02315255412543258,
+          "max_A": 0.028936044810352633,
+          "median_A": 0.02265428094968474
+        },
+        "H": {
+          "count": 88,
+          "rms_A": 0.03129293365451778,
+          "max_A": 0.04687133831317712,
+          "median_A": 0.029026255668061954
+        },
+        "N": {
+          "count": 8,
+          "rms_A": 0.016945252672849097,
+          "max_A": 0.020478198066466412,
+          "median_A": 0.016462574353421435
+        },
+        "O": {
+          "count": 8,
+          "rms_A": 0.02237033538708881,
+          "max_A": 0.030154780279852324,
+          "median_A": 0.019861557699062032
+        },
+        "heavy": {
+          "count": 64,
+          "rms_A": 0.02237134905594667,
+          "max_A": 0.030154780279852324,
+          "median_A": 0.021955414388149005
+        },
+        "all": {
+          "count": 152,
+          "rms_A": 0.027886558479169456,
+          "max_A": 0.04687133831317712,
+          "median_A": 0.026539126352890963
+        }
+      },
+      "chain_decomposition": [
+        {
+          "chain_id": 0,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            -7.926088513591399e-18,
+            -2.579259905070779e-18,
+            0.009444579939398
+          ],
+          "translation_magnitude_A": 0.009444579939398,
+          "rms_before_chain_alignment_A": 0.02696222362197503,
+          "rms_after_chain_translation_A": 0.025253938552426018,
+          "rms_after_chain_rigid_fit_A": 0.015866284047406427
+        },
+        {
+          "chain_id": 1,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            0.0,
+            0.0,
+            -0.009444579939397998
+          ],
+          "translation_magnitude_A": 0.009444579939397998,
+          "rms_before_chain_alignment_A": 0.026962223621975163,
+          "rms_after_chain_translation_A": 0.02525393855242616,
+          "rms_after_chain_rigid_fit_A": 0.015866284047406292
+        },
+        {
+          "chain_id": 2,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            3.2868444807981606e-18,
+            7.669303788529043e-18,
+            0.010470846079089463
+          ],
+          "translation_magnitude_A": 0.010470846079089463,
+          "rms_before_chain_alignment_A": 0.028781222784706146,
+          "rms_after_chain_translation_A": 0.0268089568497341,
+          "rms_after_chain_rigid_fit_A": 0.023238771018274287
+        },
+        {
+          "chain_id": 3,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            1.6534653763126303e-16,
+            0.0,
+            -0.010470846079089515
+          ],
+          "translation_magnitude_A": 0.010470846079089515,
+          "rms_before_chain_alignment_A": 0.028781222784705983,
+          "rms_after_chain_translation_A": 0.02680895684973391,
+          "rms_after_chain_rigid_fit_A": 0.023238771018274425
+        }
+      ],
+      "covalent_graph_exactly_preserved": true,
+      "covalent_edge_count": 152,
+      "maximum_bond_length_change_A": 0.0016988537002518012,
+      "bond_changes_by_type": {
+        "HN": {
+          "count": 8,
+          "max_A": 0.0005276393183413219,
+          "rms_A": 0.0004032128506989298
+        },
+        "CH": {
+          "count": 80,
+          "max_A": 0.0010087512775320828,
+          "rms_A": 0.0005337598319334663
+        },
+        "CC": {
+          "count": 40,
+          "max_A": 0.0016988537002518012,
+          "rms_A": 0.0010095262779046138
+        },
+        "CN": {
+          "count": 16,
+          "max_A": 0.0006806636421872181,
+          "rms_A": 0.0003676829226731667
+        },
+        "CO": {
+          "count": 8,
+          "max_A": 0.0003116027392353615,
+          "rms_A": 0.00024436388028923153
+        }
+      },
+      "hbond_graph_including_images_exactly_preserved": true,
+      "hbond_count": 8,
+      "both_hbond_sheet_topologies_pass": true,
+      "hbond_geometric_changes": {
+        "N_O_A": {
+          "first_range": [
+            2.867283511284483,
+            2.8807689315560836
+          ],
+          "second_range": [
+            2.864415760114038,
+            2.881447874208064
+          ],
+          "max_abs_change": 0.01635317144204551,
+          "rms_change": 0.015297963806398985
+        },
+        "H_O_A": {
+          "first_range": [
+            1.8783551131805352,
+            1.8862779755678916
+          ],
+          "second_range": [
+            1.8668461132898262,
+            1.8922534225464296
+          ],
+          "max_abs_change": 0.01943186227806515,
+          "rms_change": 0.01689319796284497
+        },
+        "N_H_O_deg": {
+          "first_range": [
+            164.08656191934355,
+            165.80128489317792
+          ],
+          "second_range": [
+            164.02779387272483,
+            166.82283292131285
+          ],
+          "max_abs_change": 1.0215480281349585,
+          "rms_change": 0.7235378556404687
+        }
+      },
+      "axial_register_from_archive": {
+        "parallel_chains_different_sheets_axial_register_A": {
+          "first": 3.74501537654472,
+          "second": 3.7630503837215996,
+          "abs_change": 0.01803500717687978
+        },
+        "antiparallel_chains_same_sheet_axial_register_A": {
+          "first": 0.6535018225929599,
+          "second": 0.652896564359759,
+          "abs_change": 0.0006052582332009004
+        }
+      },
+      "xrd_cosine": 0.9999722142395409,
+      "energy_gap_meV_per_repeat": 1.9389287825788415,
+      "coordinate_csv": "pair_2316_4476_aligned.csv",
+      "cell_matrix_A": [
+        [
+          9.43,
+          0.0,
+          5.77420965797977e-16
+        ],
+        [
+          2.9773711990882648,
+          7.014246983307595,
+          4.6659043047514155e-16
+        ],
+        [
+          0.0,
+          0.0,
+          17.46
+        ]
+      ],
+      "chain_alignment_note": "Per-chain rigid-fit values are diagnostics on one covalent spanning-tree image, not the periodic equivalence test or the plotted alignment."
+    },
+    {
+      "backbone_torsion_count": 56,
+      "maximum_backbone_torsion_change_deg": 1.1776330314291386,
+      "rms_backbone_torsion_change_deg": 0.6046494584384715,
+      "chain_centroid_translation_fraction_of_total_squared_displacement": 0.46852721603944886,
+      "pair": [
+        "0577",
+        "1363"
+      ],
+      "first_id": "1363",
+      "second_id": "0577",
+      "element_displacement": {
+        "C": {
+          "count": 48,
+          "rms_A": 0.02699964022586002,
+          "max_A": 0.034000186250835465,
+          "median_A": 0.027084964613307345
+        },
+        "H": {
+          "count": 88,
+          "rms_A": 0.03173844494825453,
+          "max_A": 0.044409120415125555,
+          "median_A": 0.031880553395360466
+        },
+        "N": {
+          "count": 8,
+          "rms_A": 0.02665271110297138,
+          "max_A": 0.03251845516554091,
+          "median_A": 0.025789234035071457
+        },
+        "O": {
+          "count": 8,
+          "rms_A": 0.030965598494531225,
+          "max_A": 0.03600388570817958,
+          "median_A": 0.030466460435622643
+        },
+        "heavy": {
+          "count": 64,
+          "rms_A": 0.027484356307766786,
+          "max_A": 0.03600388570817958,
+          "median_A": 0.027084964613307345
+        },
+        "all": {
+          "count": 152,
+          "rms_A": 0.030020814269160746,
+          "max_A": 0.044409120415125555,
+          "median_A": 0.030797767284429765
+        }
+      },
+      "chain_decomposition": [
+        {
+          "chain_id": 0,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            -1.7392885377556936e-17,
+            -4.0994254774399284e-17,
+            0.01300801544063032
+          ],
+          "translation_magnitude_A": 0.01300801544063032,
+          "rms_before_chain_alignment_A": 0.02711850982916353,
+          "rms_after_chain_translation_A": 0.023795064817116216,
+          "rms_after_chain_rigid_fit_A": 0.019000688152140344
+        },
+        {
+          "chain_id": 1,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            0.0,
+            0.0,
+            -0.013008015440630521
+          ],
+          "translation_magnitude_A": 0.013008015440630521,
+          "rms_before_chain_alignment_A": 0.027118509829163643,
+          "rms_after_chain_translation_A": 0.023795064817116237,
+          "rms_after_chain_rigid_fit_A": 0.019000688152140253
+        },
+        {
+          "chain_id": 2,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            3.4740120137325007e-17,
+            8.198850954879857e-17,
+            -0.025986749995354205
+          ],
+          "translation_magnitude_A": 0.025986749995354205,
+          "rms_before_chain_alignment_A": 0.03266626705658999,
+          "rms_after_chain_translation_A": 0.019793277345892334,
+          "rms_after_chain_rigid_fit_A": 0.014582830071141162
+        },
+        {
+          "chain_id": 3,
+          "atom_count": 38,
+          "translation_cartesian_A": [
+            0.0,
+            0.0,
+            0.025986749995353952
+          ],
+          "translation_magnitude_A": 0.025986749995353952,
+          "rms_before_chain_alignment_A": 0.032666267056589746,
+          "rms_after_chain_translation_A": 0.019793277345892268,
+          "rms_after_chain_rigid_fit_A": 0.014582830071141084
+        }
+      ],
+      "covalent_graph_exactly_preserved": true,
+      "covalent_edge_count": 152,
+      "maximum_bond_length_change_A": 0.0006999042403526001,
+      "bond_changes_by_type": {
+        "HN": {
+          "count": 8,
+          "max_A": 0.00020311647474935413,
+          "rms_A": 0.0001711998068716617
+        },
+        "CH": {
+          "count": 80,
+          "max_A": 0.0003272831038678703,
+          "rms_A": 0.00018602275548290355
+        },
+        "CC": {
+          "count": 40,
+          "max_A": 0.0004441591948454171,
+          "rms_A": 0.00027553928786813926
+        },
+        "CN": {
+          "count": 16,
+          "max_A": 0.0006999042403526001,
+          "rms_A": 0.0004090384574404293
+        },
+        "CO": {
+          "count": 8,
+          "max_A": 0.0002586492638778637,
+          "rms_A": 0.0002097396791892127
+        }
+      },
+      "hbond_graph_including_images_exactly_preserved": true,
+      "hbond_count": 8,
+      "both_hbond_sheet_topologies_pass": true,
+      "hbond_geometric_changes": {
+        "N_O_A": {
+          "first_range": [
+            2.920112964694578,
+            2.9410380602387898
+          ],
+          "second_range": [
+            2.9103829778409716,
+            2.935288472801388
+          ],
+          "max_abs_change": 0.030655082397818223,
+          "rms_change": 0.024187084602291603
+        },
+        "H_O_A": {
+          "first_range": [
+            1.9570341653948176,
+            1.9717718159640178
+          ],
+          "second_range": [
+            1.937295434257115,
+            1.9674510462850627
+          ],
+          "max_abs_change": 0.03447638170690226,
+          "rms_change": 0.025466961961348053
+        },
+        "N_H_O_deg": {
+          "first_range": [
+            157.5788456505848,
+            158.90217631295278
+          ],
+          "second_range": [
+            158.70507622876633,
+            159.7068148604171
+          ],
+          "max_abs_change": 1.1262305781815485,
+          "rms_change": 0.9787334947003479
+        }
+      },
+      "axial_register_from_archive": {
+        "parallel_chains_different_sheets_axial_register_A": {
+          "first": 3.7713305737890006,
+          "second": 3.76094777888322,
+          "abs_change": 0.010382794905780646
+        },
+        "antiparallel_chains_same_sheet_axial_register_A": {
+          "first": 0.29842759932912133,
+          "second": 0.3376112549066992,
+          "abs_change": 0.03918365557757786
+        }
+      },
+      "xrd_cosine": 0.9999242889299637,
+      "energy_gap_meV_per_repeat": 1.0002748559827523,
+      "coordinate_csv": "pair_0577_1363_aligned.csv",
+      "cell_matrix_A": [
+        [
+          9.43,
+          0.0,
+          5.77420965797977e-16
+        ],
+        [
+          2.9773711990882648,
+          7.014246983307595,
+          4.6659043047514155e-16
+        ],
+        [
+          0.0,
+          0.0,
+          17.46
+        ]
+      ],
+      "chain_alignment_note": "Per-chain rigid-fit values are diagnostics on one covalent spanning-tree image, not the periodic equivalence test or the plotted alignment."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "candidate_count": 108,
+  "total_pair_count": 5778,
+  "fresh_pair_count": 400,
+  "fresh_rms_limit_A": 0.05,
+  "fresh_max_limit_A": 0.1,
+  "fresh_energy_prefilter_meV_per_repeat": 5.0,
+  "fresh_element_pair_distance_bound_A": 0.20000001,
+  "pair_count_with_saved_feasible_witness": 54,
+  "energy_tiers": [
+    {
+      "energy_limit_meV_per_repeat": 1.0,
+      "freshly_confirmed_passing_pairs": 19,
+      "representative_group_count": 96,
+      "cached_group_count": 96,
+      "same_membership_as_cached": true
+    },
+    {
+      "energy_limit_meV_per_repeat": 2.0,
+      "freshly_confirmed_passing_pairs": 38,
+      "representative_group_count": 86,
+      "cached_group_count": 86,
+      "same_membership_as_cached": true
+    },
+    {
+      "energy_limit_meV_per_repeat": 5.0,
+      "freshly_confirmed_passing_pairs": 54,
+      "representative_group_count": 78,
+      "cached_group_count": 78,
+      "same_membership_as_cached": true
+    }
+  ],
+  "cached_vs_fresh_decision_disagreements": [],
+  "max_abs_fresh_vs_cached_best_rms_A": 2.3592239273284576e-16,
+  "quantum_calculations_rerun": false,
+  "strict_default_changed": false,
+  "search_limitation": "192-start local assignment/origin refinement; not a general proof of global matching optimality"
+}
