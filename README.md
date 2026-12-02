@@ -10,6 +10,8 @@ This repository develops a workflow for prior-constrained polymer crystal recons
 
 **PA6 首轮聚类**比较 5,778 对末态，共得到 104 个单成员组和两对合并成员（0577 与 1363，2316 与 4476）。[结果与复现入口](docs/PA6_PROGRESS_20261202.md) · [科研图和源数据](snapshot_pa6/reports/PA6_108_20261202/README.md)
 
+**PA6 按 PE 方法复核（2026-12-02）**：对同一批 108 个末态使用 PE 历史 GFN2 的能量排序代表分组，要求同一周期映射 RMS ≤ 0.02 Å、最大位移 ≤ 0.05 Å、能差 ≤ 1 meV/C₆H₁₁NO，得到 **108 个单成员组**。重新筛查全部 5,778 对，并对满足距离必要条件的 53 对从 CIF 重新配准。旧 106 组采用的“最大位移＋XRD”判据保留为独立历史结果。[方法、结果与代表结构](analyses/pa6_pe_clustering_20261202/README.md)
+
 ## 计算流程与当前验证实例
 
 当前 PE 验证实例为含两条沿 c 轴全反式链的 C4H8 周期胞，共 12 原子、4 个 CH2。生成输入采用实验晶胞及 Pnam 对称性先验；候选坐标由化学几何构造，不读取文献精修坐标。
@@ -53,6 +55,7 @@ DFT 方法和数值验证是正式标定及精修的前置条件。完整定义�
 | [snapshot/](snapshot/) | 保持项目相对目录结构的原始文件精选快照 |
 | [snapshot_pa6/](snapshot_pa6/) | PA6 先导、108 个固定胞末态、复核数据、首轮聚类与科研图 |
 | [PA6 首轮结果与复现](docs/PA6_PROGRESS_20261202.md) | 聚类判据、合并成员、末态审计和绘图命令 |
+| [PA6 按 PE 方法聚类](analyses/pa6_pe_clustering_20261202/README.md) | 历史 PE 规则在 108 个 PA6 末态上的复算、同映射证据和 108 个代表 |
 | [PA6 单候选先导](docs/PA6_PROGRESS_20261031.md) | 2026 年 10 月 31 日的历史结果、诊断与后续实验设计 |
 | [GPT Pro 咨询与本地评议](docs/reviews/20261031-gpt-pro/README.md) | 2026-10-31 已完成的网页咨询、回复原文及建议边界；不构成新增计算 |
 | [scripts/verify_snapshot.py](scripts/verify_snapshot.py) | 文件完整性和科学计数核对；不启动量化计算 |

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "validator_sha256": "096618be8bac7075c7ef671fc8cb14b84818cb883fbe4a17d17bae8524108258",
+  "input_manifest_sha256": "312c2d88076ffa0d4b063d961fa823c83ef15e20b53e77605b03697824e7be94",
+  "input_files_verified": 442,
+  "endpoint_cifs_verified": 108,
+  "descriptor_pairs_recomputed": 5778,
+  "descriptor_minimum_image_reference": "Exhaustive 125 images; singular-value lower bound excludes all omitted images for every distance",
+  "descriptor_max_difference_from_pymatgen_A": 5.329070518200751e-15,
+  "prefilter_counts": {
+    "energy_eligible": 325,
+    "pair_distance_eligible": 53,
+    "joint_prefilter_eligible": 16
+  },
+  "witness_pairs_verified": 53,
+  "saved_mapping_records_reconstructed": 106,
+  "witness_checks": [
+    "bijective atom map",
+    "element preservation",
+    "integer image shifts",
+    "metric-preserving unimodular operation",
+    "exact MIC by independent 125-image reference",
+    "RMS/max from same reconstructed mapping",
+    "optimized-origin zero mean",
+    "192 starts per pair",
+    "energy ordering"
+  ],
+  "maximum_mapping_metric_reconstruction_error_A": 2.609024107869118e-15,
+  "minimum_recomputed_RMS_A": 0.02788655847916929,
+  "geometry_eligible_pairs": 0,
+  "clusters_verified": 108,
+  "representative_cif_checksums_verified": 108,
+  "energy_sensitivity_rows_verified": 6,
+  "quantum_calculations_rerun": false,
+  "matching_search_reexecuted": false,
+  "limitations": [
+    "Reconstructs all saved witnesses but does not rerun all 192 starts or claim a global-optimum proof"
+  ],
+  "fresh_vs_archived_RMS_comparisons": 53,
+  "fresh_vs_archived_RMS_max_difference_A": 1.734723475976807e-16
+}
