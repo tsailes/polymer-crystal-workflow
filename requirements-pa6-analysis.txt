@@ -5,3 +5,4 @@ pymatgen==2026.10.24
 pymatgen-core==2026.10.31
 matplotlib==3.10.8
 pandas==3.0.1
+networkx==3.7

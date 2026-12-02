@@ -1,0 +1,50 @@
+{
+  "name": "PA6 structural small-group round 1",
+  "version": 1,
+  "topology_priority": "Same PA6 covalent edges and directed N-H...O periodic edges under the same global geometry mapping; two ac sheets",
+  "covalent_bond_bounds_A": {
+    "CC": [
+      1.25,
+      1.85
+    ],
+    "CN": [
+      1.15,
+      1.75
+    ],
+    "CO": [
+      1.05,
+      1.55
+    ],
+    "CH": [
+      0.85,
+      1.3
+    ],
+    "HN": [
+      0.8,
+      1.25
+    ]
+  },
+  "hydrogen_bond_criterion": {
+    "max_N_O_A": 3.5,
+    "max_H_O_A": 2.6,
+    "min_N_H_O_deg": 120
+  },
+  "hydrogen_bond_role": "Operational geometric contact definition inherited from the archive; not experimental bond evidence",
+  "rms_limit_A": 0.1,
+  "maximum_displacement_limit_A": 0.2,
+  "geometry_scope": "All 152 atoms; one global origin shift, 4 metric-preserving lattice isometries, element-preserving assignment and periodic images; no independent chain fitting",
+  "alignment_selection": "Minimum-RMS feasible mapping among 192 local multistart refinements, followed by exact mapped periodic graph comparison",
+  "descriptor_necessary_bound_A": 0.40000001,
+  "clustering": "SciPy complete linkage, inclusive cut at 1, lexicographically sorted four-digit IDs",
+  "dissimilarity": "For a passing mapping max(RMS/0.10, maximum/0.20); rejected pairs assigned 2, which cannot merge below cut 1",
+  "representative": "Lowest archived A-grade energy_eV_cell in the group; IDs break exact ties",
+  "energy_gate": null,
+  "energy_units": "meV/C6H11NO = delta energy_eV_cell * 1000 / 8",
+  "threshold_status": "Declared operational first-round family grouping, not an independently calibrated identity threshold",
+  "limitations": [
+    "Not a proof of a shared minimum, energy basin, or crystallographic polymorph",
+    "192-start local matching does not prove a globally optimal atom mapping",
+    "Complete linkage ensures all within-group pairs pass; some passing pairs can lie in different groups",
+    "Hydrogen-bond and covalent connectivity are required for grouping but do not replace relative packing geometry"
+  ]
+}

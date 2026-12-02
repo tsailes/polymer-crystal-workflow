@@ -6,3 +6,6 @@ snapshot/** -text
 *.yml text eol=lf
 snapshot/** -text
 snapshot_pa6/** -text
+# Preserve analysis tables and representative CIF copies byte-for-byte.
+analyses/** -text
+analyses/**/*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

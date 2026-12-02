@@ -1,0 +1,29 @@
+{
+  "candidate_count": 108,
+  "pair_count": 5778,
+  "energy_eligible_pairs": 325,
+  "pair_distance_eligible_pairs": 53,
+  "energy_and_pair_distance_eligible_pairs": 16,
+  "freshly_matched_pairs": 53,
+  "geometry_passing_pairs": 0,
+  "all_criteria_passing_pairs": 0,
+  "cluster_count": 108,
+  "cluster_size_distribution": {
+    "1": 108
+  },
+  "lowest_energy_candidate": "nylon6_2306",
+  "first_rejection_counts": {
+    "necessary_pair_distance_bound": 309,
+    "energy": 5453,
+    "same_mapping_geometry": 16
+  },
+  "maximum_target_symmetry_displacement_A": 4.070144838902081e-15,
+  "archived_AD_audit_maxima": {
+    "A_projected_fmax_eV_A": 0.049986429974523613,
+    "D_projected_fmax_eV_A": 0.049986429974523613,
+    "delta_energy_meV_atom": 3.900332127446554e-06,
+    "raw_force_vector_delta_eV_A": 8.90656328313018e-07
+  },
+  "quantum_calculations_performed": false,
+  "scientific_scope": "Tolerance groups of the archived 0.05 eV/A fixed-cell GFN2 endpoints, not confirmed polymorphs or independently verified local minima"
+}

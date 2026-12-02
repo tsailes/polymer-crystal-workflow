@@ -98,3 +98,16 @@ mpiexec -n 4 python work/g4-cold-point/run_point.py work/g4-cold-point/input.jso
 `snapshot_pa6/` 保留 10 月 31 日归档的 120 个单候选先导文件，并增补 12 月 2 日的 108 候选批次。`scripts/verify_snapshot.py` 校验 PA6 与冻结 PE 两套快照的字节、SHA-256、JSON/Python 可读性及关键状态。10 月先导的周期收敛未通过。各文件见 [PA6 清单](../provenance/pa6_source_manifest.json)。
 
 PA6 源码保留原始路径和执行环境要求；`run_ordered_pilot.py` 等准备脚本的存在不表示已经运行 PA6 DFT。第三方运行库、二进制轨迹和优化器重启未打包，部分完整轨迹分析无法仅从本精选快照重跑。迁移时在独立工作副本中配置路径与依赖，并重新冻结输入；不要直接对归档目录执行覆盖式工作流。当前实测范围及原始入口见 [PA6 进度](PA6_PROGRESS_20261031.md)。
+
+## 6. PA6 的 108 个末态按 PE 方法聚类
+
+新分析保持历史 PE GFN2 的能量排序代表分组，以及同一周期映射下 RMS ≤ 0.02 Å、最大位移 ≤ 0.05 Å 的门槛。能量按 PA6 每晶胞 8 个 C₆H₁₁NO 单元归一化，采用 ≤ 1 meV/重复单元，另给出能量阈值敏感性。周期匹配已适配 γ=67° 的斜晶胞，并通过原 PE 15→4 全部成员回归。
+
+```bash
+python -m pip install -r requirements-pa6-analysis.txt
+PYTHONDONTWRITEBYTECODE=1 python scripts/cluster_pa6_pe.py --output work/pa6-pe-clustering --workers 4
+PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v
+PYTHONDONTWRITEBYTECODE=1 python scripts/verify_pa6_pe_clustering.py --analysis work/pa6-pe-clustering
+```
+
+程序核验最终 attempt、CIF 哈希、216 份 A/D 单点与原始力，重算全部 5,778 对的距离必要条件，对通过该条件的 53 对重新执行显式配准。预期结果为 108 个单成员组。输出目录必须不存在；不会启动新的量化计算。旧“最大位移＋XRD”完全链接结果为 106 组，归档保持原义。详细方法、数据和范围见 [PA6 按 PE 方法聚类](../analyses/pa6_pe_clustering_20261202/README.md)。

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "fresh_pairs": 400,
+  "feasible_mapping_witnesses_reconstructed": 54,
+  "max_mapping_reconstruction_error_A": 1.6375789613221059e-15,
+  "members": 108,
+  "representatives": 78,
+  "energy_1_2_5_groups": [
+    96,
+    86,
+    78
+  ],
+  "paired_structure_reports": 2,
+  "paired_provenance_verified": true,
+  "threshold_provenance_verified": true,
+  "quantum_calculations_rerun": false,
+  "source_files": {
+    "analyses/pa6_relaxed_clustering_20261202/pair_details.json": "82b471dcf8f5cbf19f516d4e13a74bf4520b1e868e9d7d884790bcf6eb98e14a",
+    "analyses/pa6_relaxed_clustering_20261202/fresh_moderate_witnesses.json": "6f094f0fd1155a9038d93fc05ab38e6e7d00d66ce85dda7d144e54597b2d14eb",
+    "analyses/pa6_relaxed_clustering_20261202/fresh_moderate_summary.json": "9a8c03d9d4ce9d5a39c29b57fca11cb5ff371ada3c66336854c92e797118112f"
+  }
+}

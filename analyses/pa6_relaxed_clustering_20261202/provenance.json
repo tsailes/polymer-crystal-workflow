@@ -1,0 +1,58 @@
+{
+  "verified_manifest_file_counts": {
+    "analyses/pa6_pe_clustering_20261202/input_manifest.json": 442,
+    "provenance/pa6_source_manifest.json": 708
+  },
+  "source_git_revision": "694a44ecec8030c040bd299eba7dbf1185d76587",
+  "direct_inputs": [
+    {
+      "path": "analyses/pa6_pe_clustering_20261202/input_manifest.json",
+      "size_bytes": 109968,
+      "sha256": "312c2d88076ffa0d4b063d961fa823c83ef15e20b53e77605b03697824e7be94"
+    },
+    {
+      "path": "provenance/pa6_source_manifest.json",
+      "size_bytes": 377862,
+      "sha256": "c6f0e11c02587734fb849dea9ae40feb72c5e5cd1ccaa566343bbd5a214710a0"
+    },
+    {
+      "path": "analyses/pa6_pe_clustering_20261202/endpoints.csv",
+      "size_bytes": 29077,
+      "sha256": "9f78945a2b0a5db606d25b5145af59fa3f06ebfe383e531514be053022162c4a"
+    },
+    {
+      "path": "analyses/pa6_pe_clustering_20261202/pair_comparison.csv",
+      "size_bytes": 588806,
+      "sha256": "9c81b68c5ead03953388d644cd9c28b76931c71d3df17cf68d9493374ac9df8c"
+    },
+    {
+      "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/structure_pairs.csv",
+      "size_bytes": 761169,
+      "sha256": "66c05a6bbbc7948b0951b5f79c9f9c5968c36752a46803d8194763b48864d8f7"
+    },
+    {
+      "path": "scripts/analyze_pa6_relaxed_thresholds.py",
+      "size_bytes": 18084,
+      "sha256": "a87f959d47f3669eb2519d728b114552426612fcd3a9ec03ae5d612e95d88272"
+    },
+    {
+      "path": "scripts/periodic_pe_match.py",
+      "size_bytes": 11152,
+      "sha256": "331b4e46bf9bba962ac5256db1613c615f468e55609aef360b53733a41537bfd"
+    }
+  ],
+  "endpoint_count": 108,
+  "endpoint_hash_source": "Strict analysis endpoints.csv; each CIF hash rechecked before parsing",
+  "cached_scope": "42 configurations using the two archived same-mapping diagnostics per pair; not a search over all mappings",
+  "cached_complete_link_definition": "Min over saved alignments of max(RMS/rms_limit, max_displacement/max_limit), then max with normalized energy gap; SciPy complete linkage at inclusive cutoff 1",
+  "fresh_scope": "All 400 pairs satisfying energy <=5 meV/repeat and sorted element-pair-distance bound <=0.20000001 A are freshly matched from CIFs; all other pairs fail a necessary condition for this tier",
+  "energy_definition": "abs(archived A-grade energy_eV_cell difference) * 1000 / 8; meV/C6H11NO",
+  "grouping": "Energy-sorted greedy first-matching representative; complete-link results are a separately labeled diagnostic",
+  "libraries": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pymatgen": "2026.10.24",
+    "pymatgen-core": "2026.10.31"
+  },
+  "quantum_calculations_rerun": false
+}

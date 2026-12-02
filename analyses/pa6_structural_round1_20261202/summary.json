@@ -1,0 +1,43 @@
+{
+  "candidate_count": 108,
+  "total_pair_count": 5778,
+  "freshly_matched_pair_count": 1224,
+  "descriptor_rejected_pair_count": 4554,
+  "geometry_passing_pair_count": 456,
+  "topology_rejected_geometry_passing_pairs": 0,
+  "passing_pair_count": 456,
+  "group_count": 33,
+  "group_size_distribution": {
+    "1": 8,
+    "2": 5,
+    "3": 8,
+    "4": 5,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "10": 1
+  },
+  "multi_member_group_count": 25,
+  "singleton_count": 8,
+  "total_intragroup_pairs": 196,
+  "cached_complete_link_group_count": 33,
+  "same_membership_as_cached_geometry_only": true,
+  "largest_group": {
+    "group_id": "G01",
+    "representative_id": "2306",
+    "member_count": 10,
+    "members": "2306;4531;2372;5185;2305;3812;5251;4465;2371;3811",
+    "relative_energy_meV_per_repeat": 0.0,
+    "energy_span_meV_per_repeat": 4.840144762511045,
+    "intragroup_pair_count": 45,
+    "max_pair_rms_A": 0.09541956675523797,
+    "max_pair_displacement_A": 0.19966359326713665,
+    "max_pair_heavy_rms_A": 0.09077766398037891,
+    "max_pair_heavy_displacement_A": 0.19888144692473675,
+    "max_pair_normalized_distance": 0.9983179663356831
+  },
+  "maximum_group_energy_span_meV_per_repeat": 10.917010196521915,
+  "all_within_group_pairs_pass": true,
+  "quantum_calculations_rerun": false,
+  "source_git_revision": "128e39abd5ee48285d4f07a36276fada21dc286a"
+}

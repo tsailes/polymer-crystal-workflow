@@ -1,0 +1,2212 @@
+[
+  {
+    "path": "scripts/cluster_pa6_pe.py",
+    "size_bytes": 18057,
+    "sha256": "f5a538aeac21513bafe7b613cb50d8d6c11930bc5feb0317115e67f2918d33e3"
+  },
+  {
+    "path": "scripts/periodic_pe_match.py",
+    "size_bytes": 11152,
+    "sha256": "331b4e46bf9bba962ac5256db1613c615f468e55609aef360b53733a41537bfd"
+  },
+  {
+    "path": "snapshot/calculations/pe_pnam_candidates_20261020/assess_candidates.py",
+    "size_bytes": 11203,
+    "sha256": "aba75dbb0131fce29c922ab3bda4db2d2c68fc37dca6cf2d1e36bf69ed80b1fa"
+  },
+  {
+    "path": "snapshot/calculations/pe_pnam_candidates_20261020/audits/approx_match_check.py",
+    "size_bytes": 8681,
+    "sha256": "5a25f913347c476dd32610c67d35d55b40e3a5c3d9e0ca4da3bf7bb7710763e4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/candidates.csv",
+    "size_bytes": 40486,
+    "sha256": "eadf11d04723f419f4aa79e860398607b37dcd4e4458be775b71246933843621"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0145/attempt_001/nylon6_0145/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "71b72725600a63b0bf8bd9df2e78a34eb3d99fc99399a362e5da949eec8e5808"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0145/attempt_001/nylon6_0145/summary.json",
+    "size_bytes": 341,
+    "sha256": "c9dcbdcca9ddcb779d2c5bd7cc0ef3a148857e868ce6f530a9619980eb5f79d5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0146/attempt_003/nylon6_0146/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "00a21d1734f8aba6ef3cecee550e17b86e0c1d61d767b8304e6b00b29ecb091a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0146/attempt_003/nylon6_0146/summary.json",
+    "size_bytes": 342,
+    "sha256": "2b882d71e4497eef933852935050e3f2b318674bc57c041f43aba44317496d28"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0156/attempt_002/nylon6_0156/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "73610b3d33c8dbf646a1567585d33c225062b13a3f5c56b7d8c4e3c02f706c6c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0156/attempt_002/nylon6_0156/summary.json",
+    "size_bytes": 342,
+    "sha256": "74438e31fdb886ad91b574788d113db41a279444943115ace533e50e11d6cb4d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0157/attempt_002/nylon6_0157/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "58492a5f67ebdada99a0de7a87c49b882204d6718563428c1eae1d7150780228"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0157/attempt_002/nylon6_0157/summary.json",
+    "size_bytes": 345,
+    "sha256": "94b455508277a0599335c350560a4284b4e75fbded9cb8ee26d1cec46c49586f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0168/attempt_002/nylon6_0168/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0168f30263a013dc46e6188c0a065bc4e4e255a50956a3204f4a530dc66d75fa"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0168/attempt_002/nylon6_0168/summary.json",
+    "size_bytes": 352,
+    "sha256": "eeda8b936aa4c3aa39918451d04513c97df1d8e382937131e23452d07bd670a0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0211/attempt_001/nylon6_0211/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "891741ac7c0343710e0ccf801a697aac875a55563fdfd9a887f26a62d220b371"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0211/attempt_001/nylon6_0211/summary.json",
+    "size_bytes": 352,
+    "sha256": "f11ed69de9b4ac4962a8686a01baba9a369fb07568b5061a73ae4ebd00dac441"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0212/attempt_001/nylon6_0212/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d94b9d5196040729b6d3b451a02c2756510106f017672df6c00115cc0ac2980a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0212/attempt_001/nylon6_0212/summary.json",
+    "size_bytes": 355,
+    "sha256": "638415fe4d5230b6bd32faf8fa6a8799b39aac9a0be94d01960e076fea949f33"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0217/attempt_001/nylon6_0217/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "bb5abfa118a87297228e55cd3fcd508be68e2a5f3a51edba7b5798bc5817399b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0217/attempt_001/nylon6_0217/summary.json",
+    "size_bytes": 350,
+    "sha256": "bdb7ef1d12f2a8c4602bac8ed3b890593f9ac0d316345866d0adf7e7e9b4e04e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0505/attempt_001/nylon6_0505/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "c023f6ef0ede3df4195b6b60125c0970c02eaa82eb3fa77434c9d4c2b16ab9da"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0505/attempt_001/nylon6_0505/summary.json",
+    "size_bytes": 351,
+    "sha256": "dfc0485fc2142d8eba038d4e7188fb776a9f210ae96f7e35023d20cc6faa52cf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0506/attempt_001/nylon6_0506/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e663ef1e26cea21c5882f0f3fe50960e9150bb3771723476d1ce221a068f12d7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0506/attempt_001/nylon6_0506/summary.json",
+    "size_bytes": 349,
+    "sha256": "13531bc595b010cc272869cfec71650b1a47772fd448c1c75838fd83aa23b490"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0516/attempt_001/nylon6_0516/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "feef6a9dd7360432cfec96f6a5eea0cf272f6caad1892722990eb773696a6dc3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0516/attempt_001/nylon6_0516/summary.json",
+    "size_bytes": 349,
+    "sha256": "acba3676903e1094d29650c9faf0464e0bdebc637fb7229ed98b9b9234ee5105"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0517/attempt_002/nylon6_0517/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e90e14bcb73cc2aad54377bfad36c418c9a0a0e3497e96d5a7b5fe3d11eee3d5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0517/attempt_002/nylon6_0517/summary.json",
+    "size_bytes": 348,
+    "sha256": "ff33265f2581a9dae26e93da2497305d2b56822ae3a46dc3132f4400064cb696"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0528/attempt_002/nylon6_0528/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d0006a713903a07dbe8216ed10d6d11c25ee0985d7280d34bfa03e3645d51210"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0528/attempt_002/nylon6_0528/summary.json",
+    "size_bytes": 349,
+    "sha256": "d045e5de2c5a1713880651a233c1cbdc322db2907fa0d5846a9c7d4d814d8428"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0571/attempt_002/nylon6_0571/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "7341a05c28e13bfef2a16816ab41b385013b88c226eda042b5b1f9348c19a0b9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0571/attempt_002/nylon6_0571/summary.json",
+    "size_bytes": 349,
+    "sha256": "d5e9b0d075c54f95ce1110fdf0616ac0c93152743cdabc612c1a9cf01989fe9b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0572/attempt_002/nylon6_0572/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "04fde8a3325d15978664a89535a697290e59860231763acfda5ca7cd680b63dd"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0572/attempt_002/nylon6_0572/summary.json",
+    "size_bytes": 347,
+    "sha256": "efafe7d54c08234b49d44e95a77921d6f1e8b05a38f5fbbd5cde0670e8343e12"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0577/attempt_001/nylon6_0577/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "9dbfea5583dca30a1e5105f1073db1394d1e7dbe4587e1be4ceab582665b3563"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0577/attempt_001/nylon6_0577/summary.json",
+    "size_bytes": 349,
+    "sha256": "9bed514793f57280e8450ddfda2bf338699f690b3c17a3b9381871cad94785c0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0865/attempt_001/nylon6_0865/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "ec7c79bf8cf18910835f4cf18b5678af15c280d058bba213b410bcbd3eccac46"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0865/attempt_001/nylon6_0865/summary.json",
+    "size_bytes": 349,
+    "sha256": "236661a30c26de8cc07da6842fd97052d6be7510b750d658b398bea2859e570f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0876/attempt_001/nylon6_0876/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d02351c23ccc1537415672f2dd9025242e48f0c195c3e6203272328824813057"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0876/attempt_001/nylon6_0876/summary.json",
+    "size_bytes": 347,
+    "sha256": "02f6c57649375a0703a587e58f71eedc5e76ff099968e31142c34db6805ec76f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0931/attempt_001/nylon6_0931/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "a59007769527e246cc3156cd2527b07ebeac0af5ce615581d63191bf00ed39e4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0931/attempt_001/nylon6_0931/summary.json",
+    "size_bytes": 344,
+    "sha256": "c775c30f13f6928054894f2ec711fbe4bf1d383c036c85f61ac5b1998a17fdf4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0932/attempt_001/nylon6_0932/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e2a3921a2fd821fd928a8dd849314c5feab14566021ef4ff9c0d66b7b0c7559c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0932/attempt_001/nylon6_0932/summary.json",
+    "size_bytes": 345,
+    "sha256": "25b01a493f2efb92464119d2c2403e598b8d2264b1bb0856b9f14b39a13dee61"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0937/attempt_001/nylon6_0937/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "daae6f2f1032dfffb977f2c285f54cc3ff3b398edc3b7fca7226be157ababf48"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_0937/attempt_001/nylon6_0937/summary.json",
+    "size_bytes": 349,
+    "sha256": "4c7d74916df3ef3f7aaf7737ff0069916e9acdba518f921d3b092f6a9bb39dda"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1003/attempt_001/nylon6_1003/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "f8b91d6bdef46f469925e62391ae0d4a3f60da72ede818e97920a6431d43f3be"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1003/attempt_001/nylon6_1003/summary.json",
+    "size_bytes": 348,
+    "sha256": "50db4ab9fb5831b308419277caf729954c6b22a55282cf28b6d1f24a56cd32d6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1225/attempt_001/nylon6_1225/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "f16a08e2875c89d95403c92c97e213d4fb5ee27e90fc0f0edc5b293da064ce3c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1225/attempt_001/nylon6_1225/summary.json",
+    "size_bytes": 350,
+    "sha256": "5e25d2e1a55227fce731d51361a7b1b19684651b02d6f1cd33dc224b7ceb696a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1236/attempt_001/nylon6_1236/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "32aa015818a18f7c3acae36a8d43256191d145bc7c94aaed954bbfd9ea61e3d1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1236/attempt_001/nylon6_1236/summary.json",
+    "size_bytes": 350,
+    "sha256": "377c841c6a36c48c22a46232da1667a47dbc0053b4c067d182b2018ba6b0cb33"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1291/attempt_001/nylon6_1291/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "02cd777db7f1a23ace28ca16fd6b48ffe58663238e3a99d59e83296b441a8888"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1291/attempt_001/nylon6_1291/summary.json",
+    "size_bytes": 350,
+    "sha256": "4cb4448971c1783c460a9982edac9216aa0980b10e3d3055300bc30961eff172"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1292/attempt_002/nylon6_1292/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e185cae0001dfd420ea9f4ea0ae540c925dafffd468c8c0575e754d18be6821d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1292/attempt_002/nylon6_1292/summary.json",
+    "size_bytes": 355,
+    "sha256": "9a2cbcd6170e9f7b97e6a4a0198b7bc83fef3f96450af4208d71b770fae83002"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1297/attempt_001/nylon6_1297/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "c9abff7a955e47777dfb2ecb1a551e648df24ee5e4e47a57945f5dd1416dcfdc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1297/attempt_001/nylon6_1297/summary.json",
+    "size_bytes": 352,
+    "sha256": "e3faa29ed2f53fc1aba99280d1e1c9c425d44614748c5ed26aded612417d4802"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1363/attempt_001/nylon6_1363/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "7497aba75f441c49c31914c2889092a8f78b088035dc84fe24112a241967ae64"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1363/attempt_001/nylon6_1363/summary.json",
+    "size_bytes": 353,
+    "sha256": "67e44058b40bf625089d362fe8a3eb902a55a249cae6eeabbdda111c3ada84e4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1585/attempt_001/nylon6_1585/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d75afe87db34686e10235d85028658acaf69a65a7b5c9ab936e3ef9d0e396c42"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1585/attempt_001/nylon6_1585/summary.json",
+    "size_bytes": 349,
+    "sha256": "7c04a87c484bd1a4a5afb6e83b1a4de4d2ec7e3f99a474d633853482a46c192a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1596/attempt_001/nylon6_1596/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "69bbfaede25d6cbd31a9756cbe113f6e6beba528d72ac603a503621612f41330"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1596/attempt_001/nylon6_1596/summary.json",
+    "size_bytes": 352,
+    "sha256": "3e2e2230637039fe6a2ca5a0c45edd348af917e5093d5aeee0d202e0ef37a334"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1608/attempt_002/nylon6_1608/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "a97a13e8550dbe81225c73a07960f17b46c401b9dcbc7fd8581813425f181e6a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1608/attempt_002/nylon6_1608/summary.json",
+    "size_bytes": 350,
+    "sha256": "2e5e619665ba1fe11b4032b9f02d329295695e33c48327326f5015dad3eeed18"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1651/attempt_002/nylon6_1651/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d33c8b0a9d91773db4338298883051190706f0e72e10f3c5c6e6db4e7772d32a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1651/attempt_002/nylon6_1651/summary.json",
+    "size_bytes": 350,
+    "sha256": "43e0d9079601a79521954a672202d72803a524c262b9d35021fa429004a2311b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1657/attempt_002/nylon6_1657/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "b16eb19e1e22c85157ec4d10d59ddc354221c356777a1db07070f848b4d6bdb7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1657/attempt_002/nylon6_1657/summary.json",
+    "size_bytes": 347,
+    "sha256": "296419c12902dfe3b6251e1d9b8700b854c4428c2cdc095d76c17526fe9090e4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1668/attempt_001/nylon6_1668/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "cfad248e93a669963b75117c1d278381e96cb044638bc38636692d213f26f235"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1668/attempt_001/nylon6_1668/summary.json",
+    "size_bytes": 348,
+    "sha256": "e960de6f227e77f25bf0ae02756b4023952e031b7ca220a29bd22f647bb120ff"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1945/attempt_001/nylon6_1945/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "063ccd8a520ecdfa3ab2ffbdd7627ebbfc6fafbfdac4c1b44346799e113e58ef"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1945/attempt_001/nylon6_1945/summary.json",
+    "size_bytes": 348,
+    "sha256": "2b9c206aff77c963b41364a1736b203940a0aa7c6e0b14ba5568bb9e45552de8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1956/attempt_001/nylon6_1956/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "4f527a4ecc4deae2b91dc981306804377c4370c1ef56de85a9028e586d91b7bd"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1956/attempt_001/nylon6_1956/summary.json",
+    "size_bytes": 353,
+    "sha256": "0a24b9dce6c462ec871acac943f7ac7432141163a8277f47044eb839b780a2ab"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1968/attempt_001/nylon6_1968/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "633e27cc8211520fcec12912a4dad1ed71eda038979db3157350a8958f14349e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_1968/attempt_001/nylon6_1968/summary.json",
+    "size_bytes": 348,
+    "sha256": "42b8d5a592c73c642817e12325da86be4d9e8e379dda401bf6e9163d0a53c69f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2011/attempt_001/nylon6_2011/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "5e4acc1cbcee4857859718702035cc65a0cf57428c132d7423f964626700d6c9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2011/attempt_001/nylon6_2011/summary.json",
+    "size_bytes": 353,
+    "sha256": "7912314485eb7b0fe2fdde2146bfeaa60249ad79a0a1b5d85fa4562a3d7a57be"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2017/attempt_001/nylon6_2017/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "1b76b9d708b74e42613eb662907baef9c084a77cfb38804bf37fde1f80e5ac2d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2017/attempt_001/nylon6_2017/summary.json",
+    "size_bytes": 352,
+    "sha256": "6d580974f3b9bc14c97668ed18948657ea79d5921525e34a156c9ccd389abc6b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2028/attempt_001/nylon6_2028/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e35015ea689a8a0e99b83d15c9197d007156d1aec96ad2ade7c75dffbab0c226"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2028/attempt_001/nylon6_2028/summary.json",
+    "size_bytes": 353,
+    "sha256": "bda93a8d9db966b47880e7c0caabd19ecc4c9e03ff672a696b2e14035f0ad1c9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2233/attempt_001/nylon6_2233/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "584d090bb8df70406acea3a9d531d0697864f16449f8c0fdd0edb51a2acfef47"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2233/attempt_001/nylon6_2233/summary.json",
+    "size_bytes": 349,
+    "sha256": "4b4df17e335a98f01147209450f4ebafba4fdee0b57b043326ae952ba929611a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2305/attempt_001/nylon6_2305/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "bc2f5d3eae4a84070affd62771c83de5dc245fdcbaee3d8e366db894ae8b94d5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2305/attempt_001/nylon6_2305/summary.json",
+    "size_bytes": 352,
+    "sha256": "f61307418033bacd459ffc0713853c934561fe777d50ccb95c90442de44957c1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2306/attempt_001/nylon6_2306/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "736ba995409bcaca583061745a774f98b2843939fd2ab06b4c5f9843e49b84a9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2306/attempt_001/nylon6_2306/summary.json",
+    "size_bytes": 356,
+    "sha256": "09c20ae39beb65d12813c3af5fcac1201de0ff1b750eb7cfebeba41576d8fa6c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2316/attempt_001/nylon6_2316/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "fa2892e996f0310d050f9997a46e4fb651249a973cb9406e769458b43236fb2f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2316/attempt_001/nylon6_2316/summary.json",
+    "size_bytes": 349,
+    "sha256": "5ed8fb02a644c864dd8305a28393505dcbe804da1730b2127ebde01e027335c7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2317/attempt_002/nylon6_2317/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "b84a9432fd0fe5082c19aee63fc4782cb82acc690f46df2abf00972ad6cf62ed"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2317/attempt_002/nylon6_2317/summary.json",
+    "size_bytes": 345,
+    "sha256": "05f95dae9c6ade3a16e2905a8e27ba0cf7322f2f9f2b3680d0df3163ae83e4ad"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2328/attempt_002/nylon6_2328/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "dc84211b5a73926b7dc4585d28544cf013449f6ea6622368c146867ce4425b0f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2328/attempt_002/nylon6_2328/summary.json",
+    "size_bytes": 346,
+    "sha256": "fefa96959256f2996f5345349fba625e706bcb3d261c3f43543d090c1a93072c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2371/attempt_002/nylon6_2371/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e3ad1c9d12e1eaece66fa62ccc902d501fec3120cc8fb4c2bf2510e0bc095dee"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2371/attempt_002/nylon6_2371/summary.json",
+    "size_bytes": 350,
+    "sha256": "165692456837fbc683a43c7c15c4b0a02cbb8365353a05a74c4c60bbdf0e611d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2372/attempt_002/nylon6_2372/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0ebd315e798540e9d4d85e200e8ecc3b40cef5e01973270613e60a868f18ba12"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2372/attempt_002/nylon6_2372/summary.json",
+    "size_bytes": 346,
+    "sha256": "49c6f703e559f56dfce64c08f6960b19130ccd3e9e0453c23b7cd2880c1eb79b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2593/attempt_001/nylon6_2593/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "98d2ce945a869f9177a7c0afc6892603c04bc3fc9fa1d6e26e217a73148485db"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2593/attempt_001/nylon6_2593/summary.json",
+    "size_bytes": 350,
+    "sha256": "dd17d1b79e9bb7a79905cabc614a98802ee05169739a68b3f35d0d64b35c1003"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2665/attempt_001/nylon6_2665/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "b0484136cf8c3077f358c74528c02ecbf4103c07b214d2a0ea309794e69fc088"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2665/attempt_001/nylon6_2665/summary.json",
+    "size_bytes": 349,
+    "sha256": "9f2572e328580c5bbc1e57933f58406b2c781fbb801ca28749f3b8ff3d8c8b91"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2666/attempt_001/nylon6_2666/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "446707e678b4a026ee3a52ae5118bb401894dfcfab1f2ef082f0c2fcc6f8e387"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2666/attempt_001/nylon6_2666/summary.json",
+    "size_bytes": 352,
+    "sha256": "ebd99c2a1aa621da5cf96c7ebe45a36907846849f59821fea62a7eae78f97e45"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2676/attempt_001/nylon6_2676/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "a527acc464fa415be0b407f40670da492a9d31fe471a8c6b3b7d58c78b78ec5c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2676/attempt_001/nylon6_2676/summary.json",
+    "size_bytes": 350,
+    "sha256": "0bc4a2571f24b5f68f682abd462666c1fbf443c8dfd8084901d6517978969c73"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2677/attempt_001/nylon6_2677/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0a1e9ea2dcc3575b34b034b25a1a3e4ffc0456dfa6dfee2c1db55ef7702878f9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2677/attempt_001/nylon6_2677/summary.json",
+    "size_bytes": 349,
+    "sha256": "7f77c87039143178502871549d6fb03f8527d57cadd4c23dbff62c6219828526"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2688/attempt_001/nylon6_2688/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "fc42fce16128bd7cb18f3544008398429f8e7bc0f14477bab7c68ad3a8212299"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2688/attempt_001/nylon6_2688/summary.json",
+    "size_bytes": 347,
+    "sha256": "2f608926cfb9351549fe0fd4e71024578b8713f05c1286da4f1855c5950c2f5d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2731/attempt_001/nylon6_2731/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "ee4db362b2bb601e66e1a983e82de9d7fd4cb17b3f0c59396cfe18c115c1be57"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2731/attempt_001/nylon6_2731/summary.json",
+    "size_bytes": 352,
+    "sha256": "fec54d66caf9953ba7d82a41e0a1b5bf8e7ad32cfdabd64fcc82c1c27934f091"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2732/attempt_001/nylon6_2732/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "3a1476af163152799a621e62b2fab6c5076748df6c10688b41e54e00662ec222"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_2732/attempt_001/nylon6_2732/summary.json",
+    "size_bytes": 353,
+    "sha256": "46beb149e8707e5c6b80b3db27e41463db900735cd3919e65db22091824da0ca"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3025/attempt_001/nylon6_3025/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "5ac774f6b9696f73432cd3d1a70691cfc8617866fe4577c17809a8bed7a16992"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3025/attempt_001/nylon6_3025/summary.json",
+    "size_bytes": 348,
+    "sha256": "e00b7152d08db6db7a759d659e2e6e00a31b1d1434e8dea4eddef20942d300a7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3036/attempt_001/nylon6_3036/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "13b2e5eda889c8c7500512a527366b7412440845980e8c56657192a0f10e1d81"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3036/attempt_001/nylon6_3036/summary.json",
+    "size_bytes": 352,
+    "sha256": "4f1cd8bd26195ed29d6beb024d9fc5362c6172da70d4f116aaf6ec461ec03cc6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3090/attempt_001/nylon6_3090/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "7a05d2f6323cf847f0c28ef05c7b29e0ad9cd58a0f723baf08ed3851852506bf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3090/attempt_001/nylon6_3090/summary.json",
+    "size_bytes": 351,
+    "sha256": "759a4ce53fbd45b2b25becf12cf0be3691234c8f641bd9aed4e2aacdf470a044"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3091/attempt_001/nylon6_3091/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "6ab1b82a4988c4250f1f8cd69bea18bdeaaa61b0580baa0eba12bb12e1a44843"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3091/attempt_001/nylon6_3091/summary.json",
+    "size_bytes": 349,
+    "sha256": "5e723d66615fd94293d22206dc44299c9cdf17e2645b61233ba3aa4f91bf1c3c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3108/attempt_001/nylon6_3108/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "64b0c3ed62ef14d87ae7de31ccdb3a235a783f1d18626c3f1ccd377feac870f5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3108/attempt_001/nylon6_3108/summary.json",
+    "size_bytes": 352,
+    "sha256": "40698a0d59b9d7eed97207fcd6d608e2be1a1fac5f4a9c1f1604f2a007882fc6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3163/attempt_001/nylon6_3163/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "6719c8fe496aaa32fa08be29a7b088ba6d79e49c7059670dd0b48a38cfeb56de"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3163/attempt_001/nylon6_3163/summary.json",
+    "size_bytes": 352,
+    "sha256": "f7e0e3673cb994763b5a9afd439cc0dce28059b7feaa0ffe440e5c338224dd7a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3385/attempt_001/nylon6_3385/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "58bb45ce281ab7c4361b4b8fc3bd3ee0c3951e735751e513115532905741789b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3385/attempt_001/nylon6_3385/summary.json",
+    "size_bytes": 351,
+    "sha256": "ede976c9903ef0269b39b65ae0d2c7836d16dfbbbffdcca465017d24099d422e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3396/attempt_001/nylon6_3396/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d4eb829ee56a6252827f818334ebfea1add934b8615908e828184d450168dd09"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3396/attempt_001/nylon6_3396/summary.json",
+    "size_bytes": 349,
+    "sha256": "1627ec162aca1e4328bd3edc6546bb6350089870557e7da6297338c785a1dc44"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3450/attempt_001/nylon6_3450/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "ea2be208b2139b2f219b63867139211810ecef47a1ecb8eccd7475b730141f85"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3450/attempt_001/nylon6_3450/summary.json",
+    "size_bytes": 354,
+    "sha256": "bedb25b6b6a17c9469a5cfbdb5108bb3d7c4dc078e658e224e22143ac92ad83a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3451/attempt_001/nylon6_3451/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "924a822d38a5147bacd5a93a304b89faa1eac79193b1fed6f8bc522cc21b2d86"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3451/attempt_001/nylon6_3451/summary.json",
+    "size_bytes": 350,
+    "sha256": "906fac7f893117e8d3613d411af93a6e5e0e8a4d19ac64752411672042330818"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3468/attempt_001/nylon6_3468/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "f9b60916fa5c070af1640e472a5085b9ccddad57d3c0011f47259d3c303566e8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3468/attempt_001/nylon6_3468/summary.json",
+    "size_bytes": 350,
+    "sha256": "f91360d81d9019c10b3c1c2320ce7d17b18072918ef9c5fcb4fc9e0b769d6f18"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3523/attempt_001/nylon6_3523/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "773e9abbd4dc6fc178b564db036b8f8bb7d1ad6a3364de14d49302f4ca6a4bbb"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3523/attempt_001/nylon6_3523/summary.json",
+    "size_bytes": 350,
+    "sha256": "028d77a66e16074851de56192b49aeeb1df2bf3c6ab85dda16a57b2508b4c401"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3673/attempt_001/nylon6_3673/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "53ac03daea8cb6d9022ec77135b69b4386d55c9137df329d40865dee9d91699a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3673/attempt_001/nylon6_3673/summary.json",
+    "size_bytes": 351,
+    "sha256": "16d5c942641d7b44e5516ac51a10ef3f87e4c06244bdccb010c713c6a4676add"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3739/attempt_002/nylon6_3739/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e504c67610d6ffe76600472db4e8a0ae20b1c220ff5fdbc059039e51b026f234"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3739/attempt_002/nylon6_3739/summary.json",
+    "size_bytes": 347,
+    "sha256": "b80a00c678dc7ad87e16e886f03cb3fd91323ef836ae215c10008b60cfc4c386"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3745/attempt_002/nylon6_3745/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "54456e3bee6abf78f683082cdb413fe84b59e937754abf194743e7c40bb93682"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3745/attempt_002/nylon6_3745/summary.json",
+    "size_bytes": 346,
+    "sha256": "be79a211f7f7e645b1473bf6407d31a9e3a84eaed251ef9ab32d4a4af8f1a68e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3756/attempt_002/nylon6_3756/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "6bf2470176ec3df63f8a7c9a069e9891d5ac34c0ac6badf708b7925b66d2874a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3756/attempt_002/nylon6_3756/summary.json",
+    "size_bytes": 348,
+    "sha256": "534f28a4989098702b2f2319fc40c3a0bc8d87daaa7a8869867db4fdb25dad37"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3811/attempt_002/nylon6_3811/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "5b553b568ae3cbfd81ce6aacf108e523a39eeea9bae35eab635826cf7c8b44c2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3811/attempt_002/nylon6_3811/summary.json",
+    "size_bytes": 340,
+    "sha256": "b7eb5386bbd22219bd1ce15d261f318583949f6740e33086962bd0541f97d7de"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3812/attempt_001/nylon6_3812/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "d79a9faf1f7c86b4079e0e906d8c250ea0bc6ec2628d6aaf8099bae4aa5984cd"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_3812/attempt_001/nylon6_3812/summary.json",
+    "size_bytes": 352,
+    "sha256": "800548fbfc0bdc4d7e3e25e2bfaf23155cf9e6901c46d52f5b0036e756b22ece"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4033/attempt_001/nylon6_4033/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "77000cce945c244675c62e0b61fe1d30f9301bf048f7ff996dd8ef0326cf070e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4033/attempt_001/nylon6_4033/summary.json",
+    "size_bytes": 353,
+    "sha256": "3cbff08c1da57510d96539b8885d52fef06f2869fdc6d74a45b8f56eafe7349e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4099/attempt_001/nylon6_4099/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "385aafccbcfee96ff47e7dc675d36e434c3920dca62222e8051068d3f4600ffe"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4099/attempt_001/nylon6_4099/summary.json",
+    "size_bytes": 349,
+    "sha256": "cb95a108900dc5efc71f7873c24dcba4c04f8697aed03f7949248be0099811f0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4105/attempt_001/nylon6_4105/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "914775323bad4797d84224dd81a08a70c106a4d793eb420755f9ec8ec9b83225"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4105/attempt_001/nylon6_4105/summary.json",
+    "size_bytes": 348,
+    "sha256": "90cd7ddc385c4610a1972a6d99049b8f90c1063cb12511c53c4fc14497e7d7a7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4116/attempt_001/nylon6_4116/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "950abf4dc7f008b81f2e78696a4c976a245379689eacff6fc80667215188c633"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4116/attempt_001/nylon6_4116/summary.json",
+    "size_bytes": 354,
+    "sha256": "7bae42164d0b7af1881ccc852a698f6a2dd25d27aa8dc3111333ae13a711c0ee"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4171/attempt_001/nylon6_4171/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "7f0da915d82375b542e0ffdecae62acf0085153335fcfdbe1b542693f3f1cc9e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4171/attempt_001/nylon6_4171/summary.json",
+    "size_bytes": 349,
+    "sha256": "5085c91a8c64b09847a3dd66afd139d9a10f2731a930b4bb7adf54f06bef50d2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4172/attempt_001/nylon6_4172/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0f4390949615634efd79a1404448f2e59979405af100c713f73b62e5b2c2c6f8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4172/attempt_001/nylon6_4172/summary.json",
+    "size_bytes": 354,
+    "sha256": "b2a36a8086d97dbc260a3f3c7f5f632c0d45e4cdd1576b200a4a238e65ed2e24"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4393/attempt_001/nylon6_4393/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "63fb02129f86ffc0294e07cfb87e184922ddbe66a3c61d3ea2d9bf94f239cdfb"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4393/attempt_001/nylon6_4393/summary.json",
+    "size_bytes": 349,
+    "sha256": "f1c50bb4481b76a090fb05878aeb53579f67693affa65383696d1f1ac8a2be64"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4404/attempt_001/nylon6_4404/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "02db709bae52ec97a85906c9134277a526801ecc461b876c2066823688ba1baa"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4404/attempt_001/nylon6_4404/summary.json",
+    "size_bytes": 354,
+    "sha256": "459362b405ca49df7527ca2f7c073babf31bcd5c598ca757acbb22b6e9c93cec"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4465/attempt_001/nylon6_4465/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "729e9a38574ab32be55c616f1f9a55fee4db54d578991ef9f52d59f154c87059"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4465/attempt_001/nylon6_4465/summary.json",
+    "size_bytes": 352,
+    "sha256": "9839ade416dca395e0fc8822fb724a758aab7a32b0c98e78841a3d6be8f7c5a9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4476/attempt_001/nylon6_4476/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "fc7ca904a118beba2db6c7ba9ae29a36422d769bc0337fc476a4e72f1a314593"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4476/attempt_001/nylon6_4476/summary.json",
+    "size_bytes": 353,
+    "sha256": "4bc91ae8ab97059814276a091112c9b1152d58efd53b28ce31891a3b7638e44c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4488/attempt_001/nylon6_4488/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "e1330f7db3d458a132b172dc08ed0f6e7960e413b772fabd6916fcc0d33436cc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4488/attempt_001/nylon6_4488/summary.json",
+    "size_bytes": 354,
+    "sha256": "196f0e5e914e87d40b6e2468183fa5017e912f4059993daf419f7c19bdc56225"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4531/attempt_001/nylon6_4531/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "6f34abc6dee27f6b95f5adadeabd4a72cad7194fb4c388b662d5c1addf15a0ea"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4531/attempt_001/nylon6_4531/summary.json",
+    "size_bytes": 352,
+    "sha256": "447478b034679cfd2558edd44ba188f6407d34837ccd66a6907fe9c8b5c4ddc3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4753/attempt_001/nylon6_4753/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "15a62c137eeeba647f0b40c6d863c5cdb7b066674c8f4080a8ad9437b0038c00"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4753/attempt_001/nylon6_4753/summary.json",
+    "size_bytes": 349,
+    "sha256": "36e68741061b2baffa2e22bf2ec2426ba3993da836bc7a94d2da23b1e7f3e656"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4764/attempt_001/nylon6_4764/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "7e473835029fb16c7def1d4cbec60e97da08e009d71882e10621fcf98b80fbed"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4764/attempt_001/nylon6_4764/summary.json",
+    "size_bytes": 351,
+    "sha256": "6f9e82355d5e797aa36bef0042b92fb6ea0dfa48da4673b2f51bbe858220c29e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4825/attempt_001/nylon6_4825/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "ba30c0b2a8219dda0c1d608d83c34ca8dbd42d2406dfc36f78c0a4129b30376f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4825/attempt_001/nylon6_4825/summary.json",
+    "size_bytes": 352,
+    "sha256": "e0169053b9058ddc50cf2dbeec00f3b82065a6f65ce87e7ee32e7dc96aec4eca"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4836/attempt_001/nylon6_4836/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "dfcd69a65ef7865ed44fe94cbbd4e93251ba78e7ab6cbaba9c154919a26c296a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4836/attempt_001/nylon6_4836/summary.json",
+    "size_bytes": 352,
+    "sha256": "47c8086be421e54ad69e67213b806d5bdafe55d5eaf6876f6b592d9c63ed369e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4848/attempt_002/nylon6_4848/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "281e9c6fb48a9545f4d8696991e06768cc37b7a5eba4d2d2836492dbbd38217d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4848/attempt_002/nylon6_4848/summary.json",
+    "size_bytes": 343,
+    "sha256": "4e5e3aac32b5e91cef34fb7261fd51fb080e91913a1401fa817f6b3c3a96d676"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4891/attempt_001/nylon6_4891/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "cd3b6b5badec2247e2006be7e861c65fc3349db7f5b0cfec70b7fdd28ec4c838"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_4891/attempt_001/nylon6_4891/summary.json",
+    "size_bytes": 352,
+    "sha256": "c88df12285224e3555bd7d004b3a5b1617ac349e6d33d9a02e261ba6a56f5024"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5113/attempt_002/nylon6_5113/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "3477e2e32bd882814913f5cbedc23e244c198e8262a5736c34d92282bec76116"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5113/attempt_002/nylon6_5113/summary.json",
+    "size_bytes": 345,
+    "sha256": "b81b05176be4985b58cbca1ba92ce5ed34c39ad1fd00f59b5d44fae56d32aa6e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5124/attempt_002/nylon6_5124/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0bfdf611ebb258d43539d14fcdb7b4b2ae160da9c62c6c308c6b94ba304c65f2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5124/attempt_002/nylon6_5124/summary.json",
+    "size_bytes": 346,
+    "sha256": "580f88771eb92895baa38033365f0008ea57cdb017292d2023e9a1847d15f776"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5178/attempt_002/nylon6_5178/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "626f10a0f32e27d425efa9cb6c7c5d72d0b39ca1ec6d20c7af7afb638b03cba8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5178/attempt_002/nylon6_5178/summary.json",
+    "size_bytes": 344,
+    "sha256": "7ed6e3b7755be374231de78593094c84a61a8a54c18f1fec6b0195737b06c355"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5179/attempt_001/nylon6_5179/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "98a01fc44aee62d43bbd18e08e340cff86d2266d02cdea074a1b551d06243785"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5179/attempt_001/nylon6_5179/summary.json",
+    "size_bytes": 353,
+    "sha256": "8bee2f2cf523e33fddb266e9408d0b489e7271479a3053f7c43b8028469bf055"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5185/attempt_001/nylon6_5185/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "5347919ae8157a7df8411f974c89c6960c34f7b752b848fbdff126218333b5c8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5185/attempt_001/nylon6_5185/summary.json",
+    "size_bytes": 348,
+    "sha256": "4dade3272fde5f5832b1bd26cc1878ab268a16b097de5a335c6eb5785abd1283"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5196/attempt_001/nylon6_5196/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "a81b6818ba891f7ff2580073beb16af34160baf15c0b9c3a9e557c77f027c2b8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5196/attempt_001/nylon6_5196/summary.json",
+    "size_bytes": 348,
+    "sha256": "3cffbbc9cb60d4d40f65d58f1ed8436e5b4be169016978066f0fbc6be7b23c52"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5250/attempt_001/nylon6_5250/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "fca4bc2d641527e1f79e2db6dab562d1d3ed160575707961d0d2397cca7a394a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5250/attempt_001/nylon6_5250/summary.json",
+    "size_bytes": 352,
+    "sha256": "6fab4e4f733493e039f94fad5950fdc712ef9fe9bc9797c07709aa23802b550f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5251/attempt_001/nylon6_5251/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "097afe9b69adfbb62695e0e169104da976d00bb5d0f39ae8975658d760cdb234"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5251/attempt_001/nylon6_5251/summary.json",
+    "size_bytes": 352,
+    "sha256": "1dfda0bd9a6e0d166ff601b849bf488468a01d50b1701168a5f078ef45b4e049"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5473/attempt_001/nylon6_5473/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "6d7eb55f29729d3e3d2bd6f92a65a0137a339d52b2bea6bc82cda06e4e93ab3c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5473/attempt_001/nylon6_5473/summary.json",
+    "size_bytes": 351,
+    "sha256": "a4edeecb740dff1b7b9965ee9f8419b51f747452aac81776b5e34f57bc1d3f7f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5484/attempt_001/nylon6_5484/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "35fd9ed3917747478845d7c909c500fc3b48f3cba92944c34b00e051b414fa79"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5484/attempt_001/nylon6_5484/summary.json",
+    "size_bytes": 351,
+    "sha256": "5e2c987388632fe3fd7dc419388f95256f4e6321a35f4bb4c9e8328f6832dc00"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5538/attempt_001/nylon6_5538/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "9289bac3fe46397ef420a85e3f51383588a0486d0a5b19b5603ffcb98298597a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5538/attempt_001/nylon6_5538/summary.json",
+    "size_bytes": 352,
+    "sha256": "3138ef025ac73ffe7f6d022d3ef9975e4781960a90a0b39aca5589332a378722"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5539/attempt_001/nylon6_5539/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "8a67a1492be376077159dd37938d42e2616d1dca2764ae0e5c6ddb27a400a6c0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5539/attempt_001/nylon6_5539/summary.json",
+    "size_bytes": 352,
+    "sha256": "8e5f0420f1248948e80f0df695a23db47c3ea8b9280db06447b0ae914bc94941"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5545/attempt_001/nylon6_5545/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "0b9862f8e8e5e27922a4253a0563bdd9a6ecaddedb1bdae135555437dbd263ba"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5545/attempt_001/nylon6_5545/summary.json",
+    "size_bytes": 351,
+    "sha256": "04a7e0d1e1fe155ca0184935d1e261a9f37788430c13fb70a3fea0468a6731a8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5556/attempt_001/nylon6_5556/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "864769f233f9af74ab3a45a0c05a2cc96dc41cae678285e4ea4692bc872059c3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5556/attempt_001/nylon6_5556/summary.json",
+    "size_bytes": 351,
+    "sha256": "33a3c379cc62e8c63724cc315994ddd97735c37e712e1ed3b0aaf6ea8f4df4a2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5610/attempt_001/nylon6_5610/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "33bd5fa820b49b0069df41a708454b05f0f57c423e9403fe7bba514e71c4256b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5610/attempt_001/nylon6_5610/summary.json",
+    "size_bytes": 353,
+    "sha256": "98e94ecbdc044cca1fee1955795334063ef16f9530ad70e8110f9a64ff5ff59c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5611/attempt_001/nylon6_5611/final_structure.cif",
+    "size_bytes": 2584,
+    "sha256": "2c6a22f55ff7c484cfddea90670dd4a35b367a316a7d051ba5fc1d241c289ff1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/optimization/nylon6_5611/attempt_001/nylon6_5611/summary.json",
+    "size_bytes": 353,
+    "sha256": "19a4103e3699e1c07000a87baed41bc6cc0e665d28dbfceb66d4548a75025c3b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0145/initial/A/attempt_001/point.json",
+    "size_bytes": 15364,
+    "sha256": "251742b75cd4df314b07768406220b6eefff49ed8bd15e057b3508eab8497723"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0145/initial/D/attempt_001/point.json",
+    "size_bytes": 15363,
+    "sha256": "6cd7c4d0363c9bb81d3c8871151c2c846ac26df6203d1bb8856bfb8ef182a8f8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0146/initial/A/attempt_001/point.json",
+    "size_bytes": 15373,
+    "sha256": "ea23fe7f8a5d7211e68876d5d7f0e831a73b3d5ff1b51fc7defaba0f903f1934"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0146/initial/D/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "1e91f65a6d9e50bf7583ffc0a5f285dd06f3b185370dbecba15cd02f607425cf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0156/initial/A/attempt_001/point.json",
+    "size_bytes": 15419,
+    "sha256": "0bb9bf0b0f0b4fbf2bdd12470084e3e60bdb4186e41dc0d79e1eb80779263393"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0156/initial/D/attempt_001/point.json",
+    "size_bytes": 15427,
+    "sha256": "6ae525110485e5b00718568bd7604a1de5ea9c1e70def9cd4893eac796d60cd3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0157/initial/A/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "b6cbed99857c6e05a8538aada5c768e7d3c960526ad5e1165e9b534a698da511"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0157/initial/D/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "b18b1a7f561d64155b05919062bf2b2e227b8bd56963d4c8c3cfff0fecce5191"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0168/initial/A/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "4fbb635a9dbad3094da20f44d7f0cf31e23d9f8a4aaea81fe580d3649ba67a0e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0168/initial/D/attempt_001/point.json",
+    "size_bytes": 15391,
+    "sha256": "12168a724514deeb5af3d3149a3c18aa56ae481269506e8f5467b72913ed347e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0211/initial/A/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "dd0a59570e83da80faa6ae69235c9b212af088b928cbae9e6be77e845dcbcf7a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0211/initial/D/attempt_001/point.json",
+    "size_bytes": 15379,
+    "sha256": "ef75cb3f467235c5847bbc843715f1551f57c678da6e2709dc562086f2d2e21f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0212/initial/A/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "85715a33f00d812c60a718a54580848d61c74be8093af4cb678a446a54eed7ed"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0212/initial/D/attempt_001/point.json",
+    "size_bytes": 15382,
+    "sha256": "c64f01bc109585bc6b167398f017c210a8f5cb9e6874ba7d55d36f7558268d53"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0217/initial/A/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "74fe3313ed8cbfa3d44ea1a7c4d0529517ef2676842516219407ff09c614eda8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0217/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "4502acf500a03c8413443c697b5b290fa9882b76c1c3cd0d1f9fe122a6fa16b8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0505/initial/A/attempt_001/point.json",
+    "size_bytes": 15436,
+    "sha256": "87c22b11db1af43c5ee2de30b384d3ec3debff58e3c4f50f1ff3e19daa7efd38"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0505/initial/D/attempt_001/point.json",
+    "size_bytes": 15435,
+    "sha256": "708a094e48ce93ef48c5844ba34657c3eff79ec9f97aaedb629409a88fb4a584"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0506/initial/A/attempt_001/point.json",
+    "size_bytes": 15380,
+    "sha256": "1f1c81beb214c11bc4c42a7d28c0be99782a4e2d91175e18be5048c2609deb42"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0506/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "46989b3224d2ae2dc0d90f2354042dd48c12b2a2604582e2c2241f8b40d2037d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0516/initial/A/attempt_001/point.json",
+    "size_bytes": 15416,
+    "sha256": "84f5be1fb32e88fee66c8aa34fb12d55f83720475a6cbc28f7ef98fdea399ec8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0516/initial/D/attempt_001/point.json",
+    "size_bytes": 15419,
+    "sha256": "aa074cef70a11783bd772c7672f5ec8557831cc93bbe49662947af51d9e3ae1f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0517/initial/A/attempt_001/point.json",
+    "size_bytes": 15383,
+    "sha256": "c38e8aa395fd3ae183480042c25a04012f014cd4143182a539f47e923fd16855"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0517/initial/D/attempt_001/point.json",
+    "size_bytes": 15384,
+    "sha256": "c67d1e957a2e81b2b95cd181e45ddb065d796323b3ed67fb9dbadc0e70d96aa6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0528/initial/A/attempt_001/point.json",
+    "size_bytes": 15409,
+    "sha256": "f27a4c47d14ddcaa49b5fd50f4b180972eec577126c82f37b5e4cda304defae3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0528/initial/D/attempt_001/point.json",
+    "size_bytes": 15423,
+    "sha256": "b7100d76ef64e6187bc9f20212890c4cb72ed232b0423ab45f13b0e971662530"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0571/initial/A/attempt_001/point.json",
+    "size_bytes": 15414,
+    "sha256": "f3f20146bfe1cbef097b267550b0662b02da818d6b4f4a45477123bc0887debd"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0571/initial/D/attempt_001/point.json",
+    "size_bytes": 15413,
+    "sha256": "6ce76280c70797f58c23f7591537da65d7d888572e76bc5874ea10c7118f1166"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0572/initial/A/attempt_001/point.json",
+    "size_bytes": 15374,
+    "sha256": "98fcba0cd6d3656cf7a892b3a6b357c4c7a74fe597f18d2f9c37eab9c80c53c2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0572/initial/D/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "63cd45eb508145d151105b620389e9ad152b80a5c098d2e6d1b5f8ee45781f0c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0577/initial/A/attempt_001/point.json",
+    "size_bytes": 15465,
+    "sha256": "11c64245589ffd412f538799c9eb6445ecad03e92556f79b21fa448a176cbc9c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0577/initial/D/attempt_001/point.json",
+    "size_bytes": 15469,
+    "sha256": "473d4035a56c831b447fe2f5677a6e904e7cdc9a90fb513f6e94869879eba303"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0865/initial/A/attempt_001/point.json",
+    "size_bytes": 15361,
+    "sha256": "5ad8b8e2deff64e68687053dce42187f3473949451be99ad0658783e89a0ae05"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0865/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "fde4d6591d563ca3183394f0256de54b59c0458a5d1df247b2803b61ae729d1a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0876/initial/A/attempt_001/point.json",
+    "size_bytes": 15363,
+    "sha256": "774c7edd1a7b4527ca31e08b77a3c04f596235b8e0d41841b8fc0bd1de8e2a92"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0876/initial/D/attempt_001/point.json",
+    "size_bytes": 15359,
+    "sha256": "60e04d9a36fb75cbffe5aab5500095f00028d55220476f74f53f06478de95ca2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0931/initial/A/attempt_001/point.json",
+    "size_bytes": 15406,
+    "sha256": "1372b67f8a2e66089cee034e160fe25d9843cd34bb663d5571cab4cda68c43b9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0931/initial/D/attempt_001/point.json",
+    "size_bytes": 15410,
+    "sha256": "8331bc7edcac63648370d770925361ecf17fc2133c93c1ef10d210441a4fc255"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0932/initial/A/attempt_001/point.json",
+    "size_bytes": 15370,
+    "sha256": "8935e5c0a7999ff9df3abe03f0627994c1d91fee670abae71ec9bf4f1a413b32"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0932/initial/D/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "577b987ac29100d32f6da4cafbd11d4d7c0c1d4a3e0c961eaec9ccb3c8ae339c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0937/initial/A/attempt_001/point.json",
+    "size_bytes": 15356,
+    "sha256": "a71dd2e4e8452295ab2fee2a30c4b960cc4a2320651f028adc8b2bd8dc56e3d9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_0937/initial/D/attempt_001/point.json",
+    "size_bytes": 15355,
+    "sha256": "1fd194baa7429466754e904704bf2604faceb12026dd2ef3847b9b5748161719"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1003/initial/A/attempt_001/point.json",
+    "size_bytes": 15342,
+    "sha256": "8491b10d4e3225d20bc4593b19a7290498993c4ce22658d2cb6f724fd50d363d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1003/initial/D/attempt_001/point.json",
+    "size_bytes": 15349,
+    "sha256": "82ba84888805493da2462b6faa5e7f63160cc62a7c6fd0b008f1ef24e0feab5e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1225/initial/A/attempt_001/point.json",
+    "size_bytes": 15405,
+    "sha256": "4198caf7b042eb36441f76e2b3b3cc17a9ec632210ce5d77a2c36bf38f901ece"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1225/initial/D/attempt_001/point.json",
+    "size_bytes": 15414,
+    "sha256": "502f1af78fd5090525d40fc80031bd29bf37b77d0f9e772a5498b6d4127b1338"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1236/initial/A/attempt_001/point.json",
+    "size_bytes": 15367,
+    "sha256": "cd612dd5166c5a6ec12a70e3d330314af02130046a0d095a8eba25156d9fac61"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1236/initial/D/attempt_001/point.json",
+    "size_bytes": 15363,
+    "sha256": "f03875860d61d73c3bf131296dbe4ede57bd38dcf822d10d2bd75d63dbfb6b43"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1291/initial/A/attempt_001/point.json",
+    "size_bytes": 15361,
+    "sha256": "f1a90da95bc20ed8b5bb9ed0402da4351e015fa83d8f75cac7854bafbb55dc9d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1291/initial/D/attempt_001/point.json",
+    "size_bytes": 15362,
+    "sha256": "b719d9bcfd649b0fc5ff5ce69aade9fe363947f816b7a2bdcf1206dacb8548ec"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1292/initial/A/attempt_001/point.json",
+    "size_bytes": 15413,
+    "sha256": "67b1629ba58265f0c06f25456caa9b626e51980b93f97abdf7b70ff7fc2b01b0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1292/initial/D/attempt_001/point.json",
+    "size_bytes": 15413,
+    "sha256": "f9cba4195c278d83b2ba7b95abb6060030e7758183b15d9748badf5043825d56"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1297/initial/A/attempt_001/point.json",
+    "size_bytes": 15291,
+    "sha256": "5e02bacdafebcf0c9de46dc98861bd009444238268b20372eba072d93063f494"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1297/initial/D/attempt_001/point.json",
+    "size_bytes": 15288,
+    "sha256": "2cb57a64f53c5340f4befd1cb747b1dcd3702dbcaabb3df327ed7985e7f48a1f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1363/initial/A/attempt_001/point.json",
+    "size_bytes": 15400,
+    "sha256": "7a30429352c66f615b1e5b6d71f2f6deec80f8415376f02c240bf443a4449c5e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1363/initial/D/attempt_001/point.json",
+    "size_bytes": 15408,
+    "sha256": "128414581c0eabb89a1b4681f4e681813211241b74a3f7c846d8f2674343163c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1585/initial/A/attempt_001/point.json",
+    "size_bytes": 15382,
+    "sha256": "1fc1c4e7917f3db4ccec71dbf940e6d6d2da3d77dd0ad6297aa0ea35c89d6d02"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1585/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "5bc8b81781fada340a3722614a92013be24bdbe6a3a06fe20071afae1951990a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1596/initial/A/attempt_001/point.json",
+    "size_bytes": 15335,
+    "sha256": "0dd10300f5f0df748fd751876bd5becb3aa297867b911870cb8f4becaad009c8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1596/initial/D/attempt_001/point.json",
+    "size_bytes": 15341,
+    "sha256": "f4b5e891294c940c6a4b719299dfc23e1b0ff267b7693a38617336d8e420aaf3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1608/initial/A/attempt_001/point.json",
+    "size_bytes": 15351,
+    "sha256": "8ea9ec075e7f8f2ab17f10cf69662d1a6ef3e501a18f793a2d06623d45a38d22"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1608/initial/D/attempt_001/point.json",
+    "size_bytes": 15355,
+    "sha256": "e89841ccabeea811a0976746bfe8e07d79980973416b4183f07957ee892ef52a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1651/initial/A/attempt_001/point.json",
+    "size_bytes": 15412,
+    "sha256": "06836e729cd720c526d8d591c496044607b3cf8268060e2c1362010b75a59e73"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1651/initial/D/attempt_001/point.json",
+    "size_bytes": 15415,
+    "sha256": "7e578bf2aca17c430ce3be05e1a63cef802b9bb88b2928c56d1e93a234c2d25a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1657/initial/A/attempt_001/point.json",
+    "size_bytes": 15388,
+    "sha256": "bc1d8eda1ec1800cc63e7d87b24f075b08149889b3e9b3e74e60eb89338d2571"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1657/initial/D/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "e5faa8e3b18b836e4ddaf47b7782c3b34c2fd4b7c36805cbce4f8137801b024b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1668/initial/A/attempt_001/point.json",
+    "size_bytes": 15394,
+    "sha256": "dcc6e885592f6d7be6b6e95aa62c8e5449380947aefad3b9d35ab2ddc6fd79a3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1668/initial/D/attempt_001/point.json",
+    "size_bytes": 15390,
+    "sha256": "fe50fed4efce7a95f8c07db3665c753cbe98698f50634e2bc3a8228ec01f2de5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1945/initial/A/attempt_001/point.json",
+    "size_bytes": 15402,
+    "sha256": "0b28dd16f7c61907c99a7791e74b7dc98f8a63553cd156a442e8a8116820efdc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1945/initial/D/attempt_001/point.json",
+    "size_bytes": 15400,
+    "sha256": "b2133c6357e3c8c08a63457e033c97b040b9fce2193c91c513032f9f4750a9cc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1956/initial/A/attempt_001/point.json",
+    "size_bytes": 15423,
+    "sha256": "03ea9e2c1d9caefbd26d450558475eeabdf996d2c8dde4463bbb380ac21e6345"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1956/initial/D/attempt_001/point.json",
+    "size_bytes": 15420,
+    "sha256": "9e573c1801d43b2330b82506077b271f8d2053bf702f463757cf16c7b454e9ff"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1968/initial/A/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "e422e669d8c76370400df9335990439519a51049cde9d2406daa8ace0875c1c8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_1968/initial/D/attempt_001/point.json",
+    "size_bytes": 15388,
+    "sha256": "20d212bbb88afab0fdf28d51392001e867eb5b7e6df82d9a9ecf6cbd7ba9d2a6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2011/initial/A/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "4c34c0b7bfca96b605d97115fd5033cf645f806170bee7b32b72005a3b09a6ba"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2011/initial/D/attempt_001/point.json",
+    "size_bytes": 15369,
+    "sha256": "a2151dd768e3eff7b03402e3005cd83745f05cec56f690c9c74f26df8326de43"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2017/initial/A/attempt_001/point.json",
+    "size_bytes": 15360,
+    "sha256": "f028c008495abcde75aa7761c6a3a222fbd13c9fbe2e963c608c4af84d0b3958"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2017/initial/D/attempt_001/point.json",
+    "size_bytes": 15358,
+    "sha256": "87b9de8a69b783ceb03a837cef6b398a39496c947d1bb663cbd1353d75b011df"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2028/initial/A/attempt_001/point.json",
+    "size_bytes": 15377,
+    "sha256": "78ebb87cb1b3dce362ca493175ec9690351a4cbc00a17942fee7e2d9e00f1df2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2028/initial/D/attempt_001/point.json",
+    "size_bytes": 15389,
+    "sha256": "6ed9dd5454e002bd7b8d9146cdaf355e209b5b410b9449d9a3d633b6b7261942"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2233/initial/A/attempt_001/point.json",
+    "size_bytes": 15304,
+    "sha256": "6472834302f54f84be1fd225079b9dc175136a932e7b6d962188e230e59af533"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2233/initial/D/attempt_001/point.json",
+    "size_bytes": 15305,
+    "sha256": "a0ebc3318d51a20b16ad1291776ca98eac01e619c22d36b4ed8a56f58e2fcaa0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2305/initial/A/attempt_001/point.json",
+    "size_bytes": 15414,
+    "sha256": "b5ff798b597fc3ba5cb2a79264be45be5a6e3c6eb166afc3a85761ffa64c2622"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2305/initial/D/attempt_001/point.json",
+    "size_bytes": 15420,
+    "sha256": "d517f352ae59e820054ce458f54f06a1eb704753693ca68775a387544b535e29"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2306/initial/A/attempt_001/point.json",
+    "size_bytes": 15389,
+    "sha256": "72289c9188f28dbccdbcc502377cccf2edb1a7302be0a2b08cc9029a84baa8a9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2306/initial/D/attempt_001/point.json",
+    "size_bytes": 15391,
+    "sha256": "a1515764fce13d27180d791c92c7163171c6d2ff1f0d048a3724088bcbc24eeb"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2316/initial/A/attempt_001/point.json",
+    "size_bytes": 15368,
+    "sha256": "bb0f4b0fea402e873471586bf4ecb68833fafd6aad0d1c2ffbf3730d728546e5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2316/initial/D/attempt_001/point.json",
+    "size_bytes": 15379,
+    "sha256": "0d722bac32a2d1f93861b74b488dc6f17dc8e509ddb202014e6d8f94f10fd3df"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2317/initial/A/attempt_001/point.json",
+    "size_bytes": 15392,
+    "sha256": "9c6c642827e2c33c706a70c62afe6b94460ab7587b19c732a2afc73c767d3df1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2317/initial/D/attempt_001/point.json",
+    "size_bytes": 15401,
+    "sha256": "bf778d47103f2f9c4a92389f318d74755f7bacc8d2651270f66abdad1b8c70d0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2328/initial/A/attempt_001/point.json",
+    "size_bytes": 15411,
+    "sha256": "511fd8bb85cbdac332c1be251771cc91d5ed3f41bbfa9df371a75c779231f4b6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2328/initial/D/attempt_001/point.json",
+    "size_bytes": 15419,
+    "sha256": "de4682e934c256f1ef8d07ee46f69a2e7fd4d3a06f27f1236059e974519ea4fb"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2371/initial/A/attempt_001/point.json",
+    "size_bytes": 15379,
+    "sha256": "da30a7f940fefbd101d354e2c3a715a16fb74ff59b5d2c429d5f243dbb04a2c8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2371/initial/D/attempt_001/point.json",
+    "size_bytes": 15383,
+    "sha256": "5b7598e4ce1170ba2c27f5eb0233da257e20e9042813761ed68a9fa743bbc2dc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2372/initial/A/attempt_001/point.json",
+    "size_bytes": 15405,
+    "sha256": "1ad5186fc772232b1e8c93737eb570f15ab852188d442a010dc63731348dc3ee"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2372/initial/D/attempt_001/point.json",
+    "size_bytes": 15405,
+    "sha256": "a1f610e0e50df8c799cb31cb8db2d1dac289c4c81c31c2cccc8da25ffed7f408"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2593/initial/A/attempt_001/point.json",
+    "size_bytes": 15446,
+    "sha256": "a1f8cab51f1a050058bc74c509ba165a1ba89b88bfe4737a3d25a32cc6e81aa5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2593/initial/D/attempt_001/point.json",
+    "size_bytes": 15449,
+    "sha256": "22f5f917f02abb53e9f156bfe7b890c7edd295889daebd462367ec40f8ad4e2a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2665/initial/A/attempt_001/point.json",
+    "size_bytes": 15382,
+    "sha256": "d7013d0ba7c9f51d429b8c3f4604ef898769ec6c0bc2df9e8990a576755e1c6b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2665/initial/D/attempt_001/point.json",
+    "size_bytes": 15380,
+    "sha256": "ac7cfa3476abbd950c965f9f6c34adfcfc86926d3603f10ee82af40a941b77e7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2666/initial/A/attempt_001/point.json",
+    "size_bytes": 15411,
+    "sha256": "6359e67c3fbb57c11ea344070df454193cedc23e62b31fe4a7fa4d81ce42d1e2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2666/initial/D/attempt_001/point.json",
+    "size_bytes": 15408,
+    "sha256": "77486eeb8e6ba0f7c98b285ba308d95c7db691a4d6624bec625be0c19cb4658c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2676/initial/A/attempt_001/point.json",
+    "size_bytes": 15425,
+    "sha256": "ed59afd0466cc936350579e0acab8a98fc5521c82348c962d7c501f00c30227e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2676/initial/D/attempt_001/point.json",
+    "size_bytes": 15429,
+    "sha256": "40e4535c020e4afc0ac7f3e759e8d3453414d0f9d2dd78893feaad3ee95c8cd2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2677/initial/A/attempt_001/point.json",
+    "size_bytes": 15386,
+    "sha256": "ed55aa8aae73ef21f128b61cdffc7186de2afa8692881f71cf9de5b2e09f752b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2677/initial/D/attempt_001/point.json",
+    "size_bytes": 15386,
+    "sha256": "a13b82e640b118f630bb50eef953ab470de42c4840386f78d9950f032dfc1730"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2688/initial/A/attempt_001/point.json",
+    "size_bytes": 15418,
+    "sha256": "7affbf33fb92abedfca08d47982b9adfe8efe7bb2b8660f738b0d5665b5a3d8a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2688/initial/D/attempt_001/point.json",
+    "size_bytes": 15425,
+    "sha256": "2ac8dfffc3675d962e5cb58ad0ea2ec5aba20be83d3248a4cddbd7f0858fe0f7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2731/initial/A/attempt_001/point.json",
+    "size_bytes": 15470,
+    "sha256": "09ad8c970c2fa3ebdcc3ba8103fa43b06662f361a6d7d1d662a08fb645e1d5bc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2731/initial/D/attempt_001/point.json",
+    "size_bytes": 15474,
+    "sha256": "4593ad1eae8ee1ce97225938db1bd2f8aef125741752e0ba384d94047975e3cc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2732/initial/A/attempt_001/point.json",
+    "size_bytes": 15408,
+    "sha256": "5facdd60bd34f59ae3f45b25d143680aa27c01907cfa235b6e19d01ac8195d21"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_2732/initial/D/attempt_001/point.json",
+    "size_bytes": 15415,
+    "sha256": "41b50399fecf29c0d5649acebf0d02ef9b7f0cb8f29efcb6352340e2147d7918"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3025/initial/A/attempt_001/point.json",
+    "size_bytes": 15396,
+    "sha256": "df41b485a815f0abec6b9506c98b2139ba67ee5650f977dfbf1bf700b7fef777"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3025/initial/D/attempt_001/point.json",
+    "size_bytes": 15409,
+    "sha256": "a6cb4fd719f8c478fc533c2d9348ca759e5ca999b10e9a50a6956342369efe76"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3036/initial/A/attempt_001/point.json",
+    "size_bytes": 15373,
+    "sha256": "193b79a897d893c46fd0c078f5e1568f3101fa3fd465f9aee45087054697a5ef"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3036/initial/D/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "444383d2ecc6afc924d55f78ae7ca904130a7787b30dd7d19f2b450851d6846f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3090/initial/A/attempt_001/point.json",
+    "size_bytes": 15405,
+    "sha256": "cca12b2892bda787c95b35c9abf3e165b2ef69f15d710a3da986333bffc961a3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3090/initial/D/attempt_001/point.json",
+    "size_bytes": 15407,
+    "sha256": "633dcbfb6e78819d4a355b7630ce655a5dddbabc1a99daa897404f00e5465eab"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3091/initial/A/attempt_001/point.json",
+    "size_bytes": 15398,
+    "sha256": "d910eb6632ae6c0a63ec97672309a4b383b04bdb1780a4af68921512a21894b5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3091/initial/D/attempt_001/point.json",
+    "size_bytes": 15398,
+    "sha256": "db8c819e178326f25bf67b3ce81fdf539b33ed6b28a3f6ff6a145b7ad840ec50"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3108/initial/A/attempt_001/point.json",
+    "size_bytes": 15381,
+    "sha256": "85cc8d74698bc3e0c28160b4e93c41b0587bd842464474718f60b2a5f4ab18d4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3108/initial/D/attempt_001/point.json",
+    "size_bytes": 15384,
+    "sha256": "c0edecf54e2b061237abf8c38875220b6a633088965d1d2533eafedc9f8d57e0"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3163/initial/A/attempt_001/point.json",
+    "size_bytes": 15352,
+    "sha256": "7c19b6ffa4945abac7f8beb397a4c6df5c75972587b8562516d8473756910969"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3163/initial/D/attempt_001/point.json",
+    "size_bytes": 15354,
+    "sha256": "d67ade7393feb6f247dd5476d6f298926ea8e7e700449f4356cf845dd642f78d"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3385/initial/A/attempt_001/point.json",
+    "size_bytes": 15384,
+    "sha256": "81555243b1cb893d9fe1f825819c6f35fcc8ffdad12aa36be89b97548e9c8545"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3385/initial/D/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "c830d505d821406f3ce8d690b2f7f3e956cf2cc5d0a355e880ee011e80edb17b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3396/initial/A/attempt_001/point.json",
+    "size_bytes": 15467,
+    "sha256": "20bbe9a797d9f3263d30ad1e8ce6cb018e5e56919263a4e1e6ae39d6f0c00a3e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3396/initial/D/attempt_001/point.json",
+    "size_bytes": 15475,
+    "sha256": "f69b1927f695df06bd97e35f284e1bbccbe9cacf00ecf5fe1c65ccba8f4df48f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3450/initial/A/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "976cce392ab9c0de81fb7c1a7b4e58f7620b2d1c9ff0b9f8c9681d32a588983b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3450/initial/D/attempt_001/point.json",
+    "size_bytes": 15372,
+    "sha256": "54e83104e5a5ee97f97d535ec4718725ecfafe0ede437c531927e41636356f2b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3451/initial/A/attempt_001/point.json",
+    "size_bytes": 15356,
+    "sha256": "b156334b9441b3751e354efa67e232f55862ec0ff4ff8ed09ce93affb4687a97"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3451/initial/D/attempt_001/point.json",
+    "size_bytes": 15358,
+    "sha256": "f38a710118ebc7a72eb1bf7edec82328ba0e25df341046397204e7be1311027b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3468/initial/A/attempt_001/point.json",
+    "size_bytes": 15361,
+    "sha256": "977683accdae7646ca89d7b131e8222818389830723243da753f31dbfa5d6f52"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3468/initial/D/attempt_001/point.json",
+    "size_bytes": 15362,
+    "sha256": "ec6145e3d6e4ed3b7e2bf1e1e8cf590a9f4f771f0efaad4a4f7327181992f983"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3523/initial/A/attempt_001/point.json",
+    "size_bytes": 15373,
+    "sha256": "b7ff40a2d07fd851e18a3136e420adcd7516aceaef800346b4fe3e11a2f8c4f2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3523/initial/D/attempt_001/point.json",
+    "size_bytes": 15374,
+    "sha256": "8162c7ccf1e0fcfaef193e5b2ea1886d029b981478bf361cbb5d05b0b51b94ea"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3673/initial/A/attempt_001/point.json",
+    "size_bytes": 15365,
+    "sha256": "b5b49dd3cba83a10869165f9efff38885bbb17d1d79c4e31e8ae3675cfe72aaf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3673/initial/D/attempt_001/point.json",
+    "size_bytes": 15362,
+    "sha256": "d9724a1b6b3aee50015a5d3cfb777f1a7e06b8cbfd01cfb1085b74efdb9a0646"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3739/initial/A/attempt_001/point.json",
+    "size_bytes": 15382,
+    "sha256": "019a98a8fe91a72ade7a730d1fe3a64fe16bfec09857e714e0ec5c17d3faf2c3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3739/initial/D/attempt_001/point.json",
+    "size_bytes": 15388,
+    "sha256": "b6133389fce40ae1f2cf7a1f2167d380e848855802b4682bdc93d1b9dd07ee9a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3745/initial/A/attempt_001/point.json",
+    "size_bytes": 15391,
+    "sha256": "b7df5d683a374d07eb4d70075b53d08a932ba7e08555d6d6f9f4b5f6555ccfe4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3745/initial/D/attempt_001/point.json",
+    "size_bytes": 15388,
+    "sha256": "4b0a9872bcf0881d1695af1978f357c0586f7dec451084f065cc5a8282da330a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3756/initial/A/attempt_001/point.json",
+    "size_bytes": 15442,
+    "sha256": "346682bc81499a103498389289a9fd9868034c0a3e443e576b96ac6a414a1a7a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3756/initial/D/attempt_001/point.json",
+    "size_bytes": 15441,
+    "sha256": "061afe41f4658415afe50a813d5d7a6877ed4410dd5f6265088d564951b445e5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3811/initial/A/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "58e73acf5c35d8da58c234b1dd7362ea61979746b685e6a79d5b22d9e5ea24da"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3811/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "020ffaf3f23cb1922b89820a1c0e680d4854f445bdcfd19ca68ea75debcbdf61"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3812/initial/A/attempt_001/point.json",
+    "size_bytes": 15388,
+    "sha256": "1d9667dd54a35af9673491b693e62c95b783de23640ecd9f1c5f965526d76f2e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_3812/initial/D/attempt_001/point.json",
+    "size_bytes": 15391,
+    "sha256": "b2501c7d1b3b9929589cc87c27b3360aebe30cf0d2f72799a5fe0f46dbdde116"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4033/initial/A/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "a3d298f6e1552ea7627804abe9af80de15c8e7a8dc3a7cb1f5be8a927fcd6b42"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4033/initial/D/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "f3f3a2e4bd554d796907141e7b54a69669304ab7a6402a804913bc60953e75d8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4099/initial/A/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "38b35aff598a1dba0863cd1cd114c6ef2ee938ebe296f763c6f4b44f31aa9aa8"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4099/initial/D/attempt_001/point.json",
+    "size_bytes": 15373,
+    "sha256": "0256c83b9d1691682e0125ee663ded4e09aaae6918e02387be3309a968d70040"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4105/initial/A/attempt_001/point.json",
+    "size_bytes": 15381,
+    "sha256": "eed3c75fcac7eddc52b535460704ee1ff60d13e797fee526b04df9a8d51276af"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4105/initial/D/attempt_001/point.json",
+    "size_bytes": 15383,
+    "sha256": "8d60540b30f9f5fe7f8e094fe3e871e86be8140a8ee33b139845b2d292f53d5c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4116/initial/A/attempt_001/point.json",
+    "size_bytes": 15371,
+    "sha256": "15cb5dac5c5458dfd65695de103710048a0c4371f128232294a367e677151138"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4116/initial/D/attempt_001/point.json",
+    "size_bytes": 15372,
+    "sha256": "1b9251da1df44ce17a34bedffdf106e2df3a506262cc52054c81d486ef7bf760"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4171/initial/A/attempt_001/point.json",
+    "size_bytes": 15408,
+    "sha256": "3926d9ce7deeef005e564eb8e8e2b80050d88a7d34c8da27d6723c496e86e5d1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4171/initial/D/attempt_001/point.json",
+    "size_bytes": 15414,
+    "sha256": "e3be8e8690700b4bf9a63eef83589c5d92d2086fdccb6fe4f136796a1c84005c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4172/initial/A/attempt_001/point.json",
+    "size_bytes": 15369,
+    "sha256": "d93fcb15299bac858a128da3e4ef64dcca2f8dd67a181be4fcb817648dd42a8b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4172/initial/D/attempt_001/point.json",
+    "size_bytes": 15368,
+    "sha256": "56b0595baa71b8d77f1580e292c4deb8378683339aceec856de830a09bd0d3d1"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4393/initial/A/attempt_001/point.json",
+    "size_bytes": 15436,
+    "sha256": "87c6ad7f80ec373e3321d3f3f3682191fe7875ff4fa3206d6b6a085b709b4ade"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4393/initial/D/attempt_001/point.json",
+    "size_bytes": 15438,
+    "sha256": "dcc74e072bcdbe7a475f5d6f572090688ff89893e8440593034615a7ef49b7bb"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4404/initial/A/attempt_001/point.json",
+    "size_bytes": 15372,
+    "sha256": "a2659cdfec496de203f39ade999f4ae3bb0a27786d52050126bfeb54527daee2"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4404/initial/D/attempt_001/point.json",
+    "size_bytes": 15376,
+    "sha256": "718b55fad36c129d7bd34a71c4bbcd7c7ee8bc04d10c5712b25fad6974b59d71"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4465/initial/A/attempt_001/point.json",
+    "size_bytes": 15392,
+    "sha256": "54a2cf0cb1b7ff11c3f6243a578de1631fef1e65795e061d8d30020b6f4003f6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4465/initial/D/attempt_002/point.json",
+    "size_bytes": 15393,
+    "sha256": "075bedf405a23d8f3696c65831d8439b78bdc76ee50621a8885b9d81ad19f5cc"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4476/initial/A/attempt_001/point.json",
+    "size_bytes": 15353,
+    "sha256": "c155cad05bc22cd3740d3429228f40f106265303fa0c1bbb1599e71fc3bfb88b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4476/initial/D/attempt_002/point.json",
+    "size_bytes": 15356,
+    "sha256": "4303916ec8ce129f2c33681f53443b1b9f31cf7d0943113b77e0c600056e76da"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4488/initial/A/attempt_001/point.json",
+    "size_bytes": 15409,
+    "sha256": "3a7dafbf4c12490fe0d6ea76368cc2b5af19627c49555a2e89fa10cd2e537bbf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4488/initial/D/attempt_001/point.json",
+    "size_bytes": 15417,
+    "sha256": "6403443f9bec3afcd597c74c04436ec2e3820b66aadc5b773754c4548e0b9c32"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4531/initial/A/attempt_001/point.json",
+    "size_bytes": 15402,
+    "sha256": "86fe931afec2e3046409799745f4baf08d0b24a0ff032fe9f07c0788a48a4197"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4531/initial/D/attempt_001/point.json",
+    "size_bytes": 15403,
+    "sha256": "16083c4dfd9785919def9f5663b206a3eef8b936ab627217320247ab16300263"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4753/initial/A/attempt_001/point.json",
+    "size_bytes": 15406,
+    "sha256": "966306fc8080419db19ea32cb78ba5241948f894ecb50ffb8e4a89df3f645300"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4753/initial/D/attempt_001/point.json",
+    "size_bytes": 15409,
+    "sha256": "430ec2e7b65c9d75c3727a0a91b6bc2e1abebdf3c4fac64d75c5c807d3cf328a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4764/initial/A/attempt_001/point.json",
+    "size_bytes": 15398,
+    "sha256": "36c3795c818d1ffd6a9c274da1736ca6b925938b74c3bd9d06e23df68ad1a25e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4764/initial/D/attempt_001/point.json",
+    "size_bytes": 15396,
+    "sha256": "a3b5a703b4d8a36101300bc0d98c3717ecf598b29f1e568b645919f372728512"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4825/initial/A/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "ee4fc533ab68f26eefcd167b4681743ff2355d777cc39b236bab2b793ef0242f"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4825/initial/D/attempt_001/point.json",
+    "size_bytes": 15374,
+    "sha256": "e2e26a10fd92321fac7ee4897bd3e2de324871485d8208da990fc1dc903e9946"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4836/initial/A/attempt_001/point.json",
+    "size_bytes": 15430,
+    "sha256": "9674c0af3aed041b1282030a7fa36d810ea0b8ab897748548ad22d3d922cf62b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4836/initial/D/attempt_001/point.json",
+    "size_bytes": 15431,
+    "sha256": "0023e1f53f481fa5cb52f7f805d1e4eb8eb67299cef47c8cd1892e74eff4c873"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4848/initial/A/attempt_001/point.json",
+    "size_bytes": 15332,
+    "sha256": "60d9f125fcad23aea288810ac8d526f1c87b1b2a74479d983a4298fc12a9d710"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4848/initial/D/attempt_001/point.json",
+    "size_bytes": 15337,
+    "sha256": "6dcadf3129290425db275771298fa6b22db2cd944e7113997b1a967f3773dc81"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4891/initial/A/attempt_001/point.json",
+    "size_bytes": 15346,
+    "sha256": "64b7ade42f5d676d6b5f5c90ba4ad994a9a039ba9a0cbd0175c76c1e5a2dd219"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_4891/initial/D/attempt_001/point.json",
+    "size_bytes": 15352,
+    "sha256": "2df9287df8cbf88268039bb98e69223fbe57628c3a9bcdedf3df5a6e171c0f02"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5113/initial/A/attempt_001/point.json",
+    "size_bytes": 15398,
+    "sha256": "4e2fb3341af4d3d7fa5051b17c1c5c1faffe0a37c11202a74e111c0b83921ec9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5113/initial/D/attempt_001/point.json",
+    "size_bytes": 15394,
+    "sha256": "7bc71d66c9208f0361090ff3bdf73c12699c0dc5e0a83c20fde0d88226f6c013"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5124/initial/A/attempt_001/point.json",
+    "size_bytes": 15431,
+    "sha256": "d0b9ced1f5362d89f7c9eda658edf4375134c976ac6c822569f673b2bff8365e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5124/initial/D/attempt_001/point.json",
+    "size_bytes": 15430,
+    "sha256": "509039ddd38e3024bc1f8cc71c84fa7ddbfcddc1b74b5459e13544c1b5ce8b98"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5178/initial/A/attempt_001/point.json",
+    "size_bytes": 15402,
+    "sha256": "f5e3333b29990b8c2cc55cba8a32b29d625c7496560ef6a2729ddabf7050e82b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5178/initial/D/attempt_001/point.json",
+    "size_bytes": 15402,
+    "sha256": "f0f34386f93c29d3693a24013f57f9b2008b167842fafca7339bc26218e54222"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5179/initial/A/attempt_001/point.json",
+    "size_bytes": 15383,
+    "sha256": "0cc09503984a1ee2073082993fc740ff791382b74abe31369b04e6b0365ded9e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5179/initial/D/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "7cb40cb29dda7e20639f2fef7b205b6977f1b78965c5f6810fb5d67aa7cbf0d6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5185/initial/A/attempt_001/point.json",
+    "size_bytes": 15389,
+    "sha256": "6746041b5594c29f1307e035e5e515e19c47c5f2c2dd7e47e1e94fbb0bbcc536"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5185/initial/D/attempt_001/point.json",
+    "size_bytes": 15391,
+    "sha256": "867e919b472aa7effafb15c80db300bc28c6cc47ca20953ce532bfde5b32f7f3"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5196/initial/A/attempt_001/point.json",
+    "size_bytes": 15399,
+    "sha256": "20f742e0670972b7a116e607ab1966e6a3ff0c1c1b90cf58b33244ab64119323"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5196/initial/D/attempt_001/point.json",
+    "size_bytes": 15401,
+    "sha256": "5fb6e3f2f0ccd3a990796e05b101ec3110b00e8addad976ba9c994c3333b9445"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5250/initial/A/attempt_001/point.json",
+    "size_bytes": 15389,
+    "sha256": "0eecc49da7b3e3421113e0737b218e65e43040477a7e8f21a26fa5fd2d027876"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5250/initial/D/attempt_001/point.json",
+    "size_bytes": 15392,
+    "sha256": "5c19660617550bf3a31bf8bd1c1c42e7c9bbf838b516cc5399babbb5e436a7c5"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5251/initial/A/attempt_001/point.json",
+    "size_bytes": 15411,
+    "sha256": "28c8aa67d3cf6c62adebc6e03380fbbe3194f2e3d6874a552ef053fc4dcff9ad"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5251/initial/D/attempt_001/point.json",
+    "size_bytes": 15406,
+    "sha256": "5718d9a88b4fc76ff2625d5f7bb215872f8cb4b10a1a8b9563f6fae93dd51be6"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5473/initial/A/attempt_001/point.json",
+    "size_bytes": 15418,
+    "sha256": "331ba04b36a2f37354b2af6dfb19a57cfde0c0c977479846477314f96db42427"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5473/initial/D/attempt_001/point.json",
+    "size_bytes": 15417,
+    "sha256": "b11c85f56a22cb99db07d128ac151e5fbd3b4200996400d5c701a26c7d61deed"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5484/initial/A/attempt_001/point.json",
+    "size_bytes": 15376,
+    "sha256": "cc8e58dd1b44dc7b295f05b43000bbf9f3f71165fac1bdf3e7b6827a93c90be4"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5484/initial/D/attempt_001/point.json",
+    "size_bytes": 15384,
+    "sha256": "0d860cce8687cb8cb26b8f4a1075d8f22ff9c47066daae449c3537616b6d50bf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5538/initial/A/attempt_001/point.json",
+    "size_bytes": 15422,
+    "sha256": "95622ea216b008b065c5639884689a06e8b5f8ff239b25ce2ee552e403fda2ff"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5538/initial/D/attempt_001/point.json",
+    "size_bytes": 15427,
+    "sha256": "0df7ccb37e63f4a0bdf96f3044c12b2755f7788ab690410c2dc2b02ade4e2c82"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5539/initial/A/attempt_001/point.json",
+    "size_bytes": 15376,
+    "sha256": "2af04694df9768c315c474d760afb6344a1a8c1389d16ffaf8fbcc38f7717cb7"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5539/initial/D/attempt_001/point.json",
+    "size_bytes": 15374,
+    "sha256": "cf3582fb72e74063e859d5cda6f44f78e2dfe19a67d39ba297ec72d618727daf"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5545/initial/A/attempt_001/point.json",
+    "size_bytes": 15338,
+    "sha256": "b22b475f5e3ba7ac9f8e37ae66676ca1683a3c7fd5d98da537e18c138f1a83c9"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5545/initial/D/attempt_001/point.json",
+    "size_bytes": 15337,
+    "sha256": "341d912236901d082040e96b3b297cb9afe5c5a6b4a85f5ea2dbd4ec98bac27a"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5556/initial/A/attempt_001/point.json",
+    "size_bytes": 15421,
+    "sha256": "a4ffc29cecae092d29c44667d55a1a913d2d77cf9c2944837c7e6ee354e2b566"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5556/initial/D/attempt_001/point.json",
+    "size_bytes": 15427,
+    "sha256": "9758c5e840b997f334c8ecb20283ab11e3051e093d8cde9e8ef001329216728b"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5610/initial/A/attempt_001/point.json",
+    "size_bytes": 15370,
+    "sha256": "ca5c7d48a66633baa6c923212b9e3f0aa325fb4386a5313afd38f2264668e38e"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5610/initial/D/attempt_001/point.json",
+    "size_bytes": 15375,
+    "sha256": "525e521632a4f9fb95461dfed5d258ed8c9990b90a46202c1c84abbc2344e133"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5611/initial/A/attempt_001/point.json",
+    "size_bytes": 15378,
+    "sha256": "cdd409ad91f87160b957904f9d8bf55c7a01a3881ccd68d769fdfc3e056a8f9c"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification/nylon6_5611/initial/D/attempt_001/point.json",
+    "size_bytes": 15387,
+    "sha256": "95d136a9aeeb89dd0302d9b70e862b422e50c566a32cec5ea56002ccaee8b542"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_external_108_gfn2/results/verification_summary.json",
+    "size_bytes": 88856,
+    "sha256": "11ecaff57eca4a6f00171212f9979b85979e06a4ba4213150e8e663df451f827"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/endpoints.csv",
+    "size_bytes": 20498,
+    "sha256": "0e0d2579eb034ab35a69ee97c36b36933a209d8e646dd31adbb136fd7fbc7b94"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/pair_comparison.csv",
+    "size_bytes": 602999,
+    "sha256": "4edaf08c23b3f7b35b77e7b072db2d1520d94acfbffe03ac081c32f7380e8eac"
+  },
+  {
+    "path": "snapshot_pa6/calculations/nylon6_first_round_clustering/results/summary.json",
+    "size_bytes": 1874,
+    "sha256": "82fcf0aa607eff0b7008cb6f5158d2022dc9dd744c6cd248ac7daad2eb3e5f01"
+  },
+  {
+    "path": "snapshot_pa6/reports/PA6_108_20261202/source/audit_clusters.py",
+    "size_bytes": 13358,
+    "sha256": "7b75f6a20ff3461a84860634703d049b3902af55a80323c0693154837672982b"
+  }
+]

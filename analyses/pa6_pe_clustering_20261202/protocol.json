@@ -1,0 +1,68 @@
+{
+  "material": "ordered alpha-PA6",
+  "atom_count": 152,
+  "composition": "C48 H88 N8 O8",
+  "chemical_repeat": "C6H11NO",
+  "repeat_units_per_cell": 8,
+  "fixed_cell_A_deg": [
+    9.43,
+    7.619999999999999,
+    17.46,
+    90.0,
+    90.0,
+    67.0
+  ],
+  "target_spacegroup_number": 14,
+  "target_setting": "P 1 1 21/n",
+  "target_operations": [
+    "x,y,z",
+    "-x+1/2,-y+1/2,z+1/2",
+    "-x,-y,-z",
+    "x+1/2,y+1/2,-z+1/2"
+  ],
+  "grouping": "energy-sorted greedy first matching representative (historical PE GFN2 policy)",
+  "energy_source": "archived A-grade energy_eV_cell; no inference about E versus F(T)",
+  "energy_tolerance_meV_per_repeat": 1.0,
+  "energy_normalization_note": "1 meV/C6H11NO is a per-chemical-repeat transfer of the PE 1 meV/CH2 rule, not a PA6-calibrated physical tolerance",
+  "rms_tolerance_A": 0.02,
+  "maximum_displacement_tolerance_A": 0.05,
+  "inclusive_thresholds": true,
+  "same_mapping_required": true,
+  "xrd_used_for_clustering": false,
+  "pair_distance_prefilter": "Sorted periodic distances for each element-pair type; max difference <= 2*maximum_displacement + 1e-8 A",
+  "periodic_matching": "Exact nonorthogonal minimum images; lattice-metric-preserving integer isometries; all carbon anchors; alternating element-preserving Hungarian assignment and mean-residual origin refinement",
+  "search_limitation": "Multistart local assignment/translation refinement; not a general global matching proof",
+  "raw_endpoint_force_limit_eV_A": 0.05,
+  "force_limit_note": "Existing PA6 acceptance retained; PE's finer <0.01 eV/A optimization was not rerun",
+  "numerical_settings": {
+    "A": {
+      "mesh": [
+        4,
+        5,
+        2
+      ],
+      "accuracy": 0.1,
+      "EPS_SCF": 1e-09,
+      "timeout_seconds": 7200
+    },
+    "D": {
+      "mesh": [
+        6,
+        7,
+        3
+      ],
+      "accuracy": 0.001,
+      "EPS_SCF": 1e-11,
+      "timeout_seconds": 7200
+    }
+  },
+  "libraries": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pymatgen": "2026.10.24",
+    "pymatgen-core": "2026.10.31"
+  },
+  "source_git_revision": "abbcddd49ca48c30b9be5c7ce728f6d8dc9caa0a",
+  "source_pe_method": "snapshot/calculations/pe_pnam_candidates_20261020/assess_candidates.py",
+  "source_pe_matcher": "snapshot/calculations/pe_pnam_candidates_20261020/audits/approx_match_check.py"
+}
