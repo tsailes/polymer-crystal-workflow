@@ -1,0 +1,68 @@
+{
+  "assignment_sha256": "11e7d7a890f257c1d0a3d277bf42f92bf896153e93ba56d21abf631e6f19efdc",
+  "engine_sha256": "1497870e84fc4092890d1345a7ea8f61922cc162ced32cab86e359a7b9142b6f",
+  "template_sha256": "9a61f768ae20d7b0ba627078a9df95fc4e9d52d2e2d6bbf372c968e4e0e38f20",
+  "original_calculator_sha256": "c8b1bc0b517579709d8885aa6e679226fb07aa0d0d4dc51b1403f22ca0df36c4",
+  "threads": 4,
+  "pilot": "nylon6_0505",
+  "grades": {
+    "A": {
+      "mesh": [
+        4,
+        5,
+        2
+      ],
+      "accuracy": 0.1,
+      "EPS_SCF": 1e-09,
+      "timeout_seconds": 7200
+    },
+    "B": {
+      "mesh": [
+        4,
+        5,
+        2
+      ],
+      "accuracy": 0.01,
+      "EPS_SCF": 1e-10,
+      "timeout_seconds": 7200
+    },
+    "C": {
+      "mesh": [
+        6,
+        7,
+        3
+      ],
+      "accuracy": 0.01,
+      "EPS_SCF": 1e-10,
+      "timeout_seconds": 7200
+    },
+    "D": {
+      "mesh": [
+        6,
+        7,
+        3
+      ],
+      "accuracy": 0.001,
+      "EPS_SCF": 1e-11,
+      "timeout_seconds": 7200
+    },
+    "E": {
+      "mesh": [
+        8,
+        10,
+        4
+      ],
+      "accuracy": 0.0001,
+      "EPS_SCF": 1e-12,
+      "timeout_seconds": 7200
+    }
+  },
+  "candidate_count": 108,
+  "raw_force_delta_eV_A_lt": 0.002,
+  "energy_delta_meV_atom_lt": 0.1,
+  "fmax_projected_eV_A_lt": 0.05,
+  "maxstep_A": 0.05,
+  "max_ionic_steps": 300,
+  "external_package_archive_sha256": "6f0f3f7619d401c55839519de176b3217d1d3cdbad166b8366fc4a9187a086a6",
+  "original_manifest_sha256": "9b42776377e565a8242f83d6bb61e53f44213a81140fd29ee7c83a79ec94a9e2"
+}

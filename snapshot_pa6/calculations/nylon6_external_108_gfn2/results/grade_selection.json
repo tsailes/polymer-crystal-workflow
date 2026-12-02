@@ -1,0 +1,83 @@
+{
+  "selected": "A",
+  "reference": "D",
+  "grades": [
+    {
+      "grade": "A",
+      "mesh": [
+        4,
+        5,
+        2
+      ],
+      "accuracy": 0.1,
+      "EPS_SCF": 1e-09,
+      "timeout_seconds": 7200,
+      "scf_steps": 21,
+      "energy_eV_cell": -5548.869520895716,
+      "seconds": 88.17029148699999,
+      "max_projected_force_eV_A": 0.795697425239274,
+      "attempt": "pilot/A/attempt_001",
+      "compared_to": "D",
+      "delta_energy_meV_atom": 3.174531421360658e-06,
+      "max_raw_force_vector_delta_eV_A": 7.272178468860204e-07,
+      "within_tolerances": true
+    },
+    {
+      "grade": "B",
+      "mesh": [
+        4,
+        5,
+        2
+      ],
+      "accuracy": 0.01,
+      "EPS_SCF": 1e-10,
+      "timeout_seconds": 7200,
+      "scf_steps": 22,
+      "energy_eV_cell": -5548.86952089572,
+      "seconds": 92.83526434100003,
+      "max_projected_force_eV_A": 0.795697425239274,
+      "attempt": "pilot/B/attempt_001",
+      "compared_to": "D",
+      "delta_energy_meV_atom": 3.1745553554317573e-06,
+      "max_raw_force_vector_delta_eV_A": 7.272178468860204e-07,
+      "within_tolerances": true
+    },
+    {
+      "grade": "C",
+      "mesh": [
+        6,
+        7,
+        3
+      ],
+      "accuracy": 0.01,
+      "EPS_SCF": 1e-10,
+      "timeout_seconds": 7200,
+      "scf_steps": 22,
+      "energy_eV_cell": -5548.869520413195,
+      "seconds": 251.33189585500003,
+      "max_projected_force_eV_A": 0.7956973272131939,
+      "attempt": "pilot/C/attempt_001",
+      "compared_to": "D",
+      "delta_energy_meV_atom": 4.786814219857517e-11,
+      "max_raw_force_vector_delta_eV_A": 0.0,
+      "within_tolerances": true
+    },
+    {
+      "grade": "D",
+      "mesh": [
+        6,
+        7,
+        3
+      ],
+      "accuracy": 0.001,
+      "EPS_SCF": 1e-11,
+      "timeout_seconds": 7200,
+      "scf_steps": 24,
+      "energy_eV_cell": -5548.869520413187,
+      "seconds": 274.112086633,
+      "max_projected_force_eV_A": 0.7956973272131939,
+      "attempt": "pilot/D/attempt_001",
+      "compared_to": null
+    }
+  ]
+}

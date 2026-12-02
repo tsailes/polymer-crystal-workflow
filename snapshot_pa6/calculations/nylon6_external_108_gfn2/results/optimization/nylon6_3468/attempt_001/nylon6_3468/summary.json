@@ -1,0 +1,12 @@
+{
+  "candidate_id": "nylon6_3468",
+  "status": "converged",
+  "error": null,
+  "wall_seconds": 6961.347176788997,
+  "ionic_steps": 69,
+  "force_evaluations": 70,
+  "first_scf_seconds": 99.94639891800034,
+  "median_force_eval_seconds": 99.12143033749817,
+  "initial_max_force_eV_A": 1.0475998797765818,
+  "final_max_force_eV_A": 0.04695847845585569
+}

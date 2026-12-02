@@ -1,0 +1,7 @@
+# Versions used to replay PA6 endpoint clustering and regenerate the figures.
+numpy==2.4.3
+scipy==1.17.1
+pymatgen==2026.10.24
+pymatgen-core==2026.10.31
+matplotlib==3.10.8
+pandas==3.0.1

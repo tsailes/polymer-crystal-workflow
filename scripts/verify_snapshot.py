@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -88,6 +89,25 @@ def main():
         failures.append("PA6 recorded no-network diagnostic changed")
     if diagnosis["tight_endpoint_b_doubling"]["b_doubled_fmax_eV_A"] <= 0.005:
         failures.append("PA6 recorded periodic-sensitivity failure changed")
+    pa6_calculations = ROOT / "snapshot_pa6/calculations"
+    pa6_batch = pa6_calculations / "nylon6_external_108_gfn2/results/candidates.csv"
+    pa6_round = pa6_calculations / "nylon6_first_round_clustering/results"
+    pa6_summary = load(pa6_round / "summary.json")
+    strict = pa6_summary["strict_result"]
+    batch_counts = (pa6_summary["candidate_count"], pa6_summary["pair_count"],
+                    strict["cluster_count"], strict["joint_pairs"])
+    if batch_counts != (108, 5778, 106, 2):
+        failures.append(f"PA6 batch counts differ from the verified 108-candidate run: {batch_counts}")
+    if hashlib.sha256(pa6_batch.read_bytes()).hexdigest() != pa6_summary["input_manifest_sha256"]:
+        failures.append("PA6 batch input checksum differs from the clustering input")
+    with (pa6_round / "endpoints.csv").open(encoding="utf-8-sig", newline="") as f:
+        endpoints = list(csv.DictReader(f))
+    if len(endpoints) != 108 or len({row["id"] for row in endpoints}) != 108:
+        failures.append("PA6 endpoint table does not contain 108 unique candidates")
+    for row in endpoints:
+        cif = pa6_batch.parent / row["final_cif"]
+        if not cif.is_file() or hashlib.sha256(cif.read_bytes()).hexdigest() != row["final_sha256"]:
+            failures.append(f"PA6 endpoint CIF checksum mismatch: {row['id']}")
     report = dict(passed=not failures, files_verified=len(paths), bytes_verified=total_bytes,
                   candidate_counts={k: counts.get(k) for k in expected},
                   variable_cell_cold_verification=cold,
@@ -96,6 +116,8 @@ def main():
                                  atom_count=selection["atom_count"],
                                  strict_bond_count=diagnosis["tight_geometry"]["strict_bond_count"],
                                  periodic_convergence_passed=False),
+                  pa6_batch=dict(candidate_count=batch_counts[0], pair_count=batch_counts[1],
+                                 cluster_count=batch_counts[2], joint_pairs=batch_counts[3]),
                   quantum_calculations_rerun=False, failures=failures)
     if args.output:
         out = args.output.resolve()

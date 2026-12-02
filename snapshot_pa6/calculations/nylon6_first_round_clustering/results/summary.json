@@ -1,0 +1,55 @@
+{
+  "candidate_count": 108,
+  "pair_count": 5778,
+  "input_manifest": "../../nylon6_external_108_gfn2/results/candidates.csv",
+  "input_manifest_sha256": "eadf11d04723f419f4aa79e860398607b37dcd4e4458be775b71246933843621",
+  "search_stol": 3.0,
+  "grouping": "complete linkage",
+  "strict_result": {
+    "max_displacement_below_A": 0.05,
+    "cosine_above": 0.9999,
+    "geometry_pairs": 2,
+    "xrd_pairs": 49,
+    "joint_pairs": 2,
+    "cluster_count": 106,
+    "groups": "0145 | 0146 | 0156 | 0157 | 0168 | 0211 | 0212 | 0217 | 0505 | 0506 | 0516 | 0517 | 0528 | 0571 | 0572 | 0577 1363 | 0865 | 0876 | 0931 | 0932 | 0937 | 1003 | 1225 | 1236 | 1291 | 1292 | 1297 | 1585 | 1596 | 1608 | 1651 | 1657 | 1668 | 1945 | 1956 | 1968 | 2011 | 2017 | 2028 | 2233 | 2305 | 2306 | 2316 4476 | 2317 | 2328 | 2371 | 2372 | 2593 | 2665 | 2666 | 2676 | 2677 | 2688 | 2731 | 2732 | 3025 | 3036 | 3090 | 3091 | 3108 | 3163 | 3385 | 3396 | 3450 | 3451 | 3468 | 3523 | 3673 | 3739 | 3745 | 3756 | 3811 | 3812 | 4033 | 4099 | 4105 | 4116 | 4171 | 4172 | 4393 | 4404 | 4465 | 4488 | 4531 | 4753 | 4764 | 4825 | 4836 | 4848 | 4891 | 5113 | 5124 | 5178 | 5179 | 5185 | 5196 | 5250 | 5251 | 5473 | 5484 | 5538 | 5539 | 5545 | 5556 | 5610 | 5611"
+  },
+  "composition": {
+    "C": 48,
+    "H": 88,
+    "N": 8,
+    "O": 8
+  },
+  "cell_A_deg": [
+    9.43,
+    7.62,
+    17.46,
+    90,
+    90,
+    67
+  ],
+  "repeat_units_per_cell": 8,
+  "packing_review_count": 0,
+  "xrd": {
+    "wavelength_A": 1.5406,
+    "two_theta_deg": [
+      5,
+      90
+    ],
+    "spacing_deg": 0.01,
+    "fwhm_deg": 0.2,
+    "sensitivity_widths_deg": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "symprec": 0,
+    "comparison": "uncentered cosine of Gaussian-broadened powder profiles"
+  },
+  "libraries": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pymatgen": "2026.10.24",
+    "pymatgen-core": "2026.10.31"
+  }
+}

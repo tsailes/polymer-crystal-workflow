@@ -1,0 +1,24 @@
+{
+  "mesh": [
+    4,
+    5,
+    2
+  ],
+  "threads": 4,
+  "force_threshold_eV_A": 0.05,
+  "maxsteps": 300,
+  "maxstep_A": 0.05,
+  "accuracy": 0.1,
+  "EPS_SCF": 1e-09,
+  "cell_parameters": [
+    9.43,
+    7.62,
+    17.46,
+    90.0,
+    90.0,
+    67.0
+  ],
+  "symmetry": "P 1 1 21/n",
+  "source_cif": "nylon6_2688.cif",
+  "timeout_seconds": 7200
+}
