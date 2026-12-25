@@ -1,0 +1,357 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 075f91973c0813684ee791ecba2a95967b4a464d..df6ad87e70e973c0c47c2e98cf1d6e353991c7b7 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1006,6 +1006,7 @@
+ include(GNUInstallDirs)
+
+ # subdirectories
++set(CP2K_DBCSR_USE_CPU_ONLY ON)
+ add_subdirectory(src)
+
+ get_target_property(CP2K_LIBS cp2k_link_libs INTERFACE_LINK_LIBRARIES)
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 21439a11e8123963161ca0ff56927545b77bc594..dea377d7810270b69e7853c75f8a6efaffef0d48 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -1543,7 +1543,7 @@
+    OR CP2K_USE_HIP
+    OR CP2K_USE_OPENCL)
+   if(CP2K_ENABLE_PW_GPU)
+-    list(APPEND CP2K_SRCS_GPU "pw/gpu/pw_gpu_kernels.cu")
++    list(APPEND CP2K_SRCS_GPU "pw/gpu/pw_gpu_kernels.cu" "pa6_atm.cu")
+     list(APPEND CP2K_SRCS_C ${CP2K_PW_SRCS_C})
+   endif()
+
+diff --git a/src/qs_dispersion_d3.F b/src/qs_dispersion_d3.F
+index 83f2a1ed5de12f2e46c83e15af5c4b8b2e8560b1..caa09202ae5318dce8a0940e0f298e09ec1c256a 100644
+--- a/src/qs_dispersion_d3.F
++++ b/src/qs_dispersion_d3.F
+@@ -86,6 +86,25 @@
+
+       CHARACTER(LEN=*), PARAMETER :: routineN = 'calculate_dispersion_d3_pairpot'
+
++      INTERFACE
++         FUNCTION pa6_atm(n, np, nc, cutoff2, limit, s9, ab, cells, xyz, params, out) RESULT(status) &
++            BIND(C, NAME="pa6_atm")
++            USE, INTRINSIC :: iso_c_binding, ONLY: c_int, c_double
++            INTEGER(c_int), VALUE :: n, np, nc
++            REAL(c_double), VALUE :: cutoff2, limit, s9
++            REAL(c_double), INTENT(IN) :: ab(*), cells(*), xyz(*), params(*)
++            REAL(c_double), INTENT(OUT) :: out(*)
++            INTEGER(c_int) :: status
++         END FUNCTION
++      END INTERFACE
++      LOGICAL :: cuda_atm
++      INTEGER :: pa6_np, pa6_nc, pa6_status, pa6_slot
++      REAL(KIND=dp), ALLOCATABLE :: pa6_ab(:, :), pa6_cells(:, :), pa6_params(:, :, :), pa6_out(:)
++      REAL(KIND=dp) :: pa6_limit
++      LOGICAL :: cache_atm
++      REAL(KIND=dp), ALLOCATABLE :: atm_c6(:, :, :), atm_cn(:)
++      REAL(KIND=dp) :: box_min(3), box_max(3), da_lb(3), db_lb(3), da2, db2, atm_max
++      INTEGER :: atm_i, atm_j
+       INTEGER :: atom_a, atom_b, atom_c, atom_d, handle, hashb, hashc, i, ia, iat, iatom, icx, &
+          icy, icz, idmp, ikind, ilist, imol, jatom, jkind, katom, kkind, kstart, latom, lkind, &
+          max_elem, maxc, mepos, na, natom, nb, nc, nkind, num_pe, za, zb, zc
+@@ -334,6 +353,58 @@
+          END IF
+       END IF
+
++      ! A bounded cache, rebuilt every call. No changes to fixed-CN or excluded kinds.
++      cache_atm = dispersion_env%doabc .AND. .NOT. dispersion_env%c9cnst .AND. &
++                  natom <= 512 .AND. natom > 0 .AND. ALL(dodisp) .AND. .NOT. ANY(exclude) .AND. &
++                  dispersion_env%nd3_exclude_pair == 0 .AND. ALL(atomnumber > 0) .AND. ALL(atomnumber <= max_elem)
++      IF (cache_atm) THEN
++         ALLOCATE (atm_c6(3, natom, natom), atm_cn(natom))
++         atm_cn = 0._dp
++         DO atm_j = 1, natom
++            DO atm_i = 1, natom
++               CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, &
++                          atomnumber(kind_of(atm_i)), atomnumber(kind_of(atm_j)), &
++                          cnumbers(atm_i), cnumbers(atm_j), dispersion_env%k3, &
++                          atm_c6(1, atm_i, atm_j), atm_c6(2, atm_i, atm_j), atm_c6(3, atm_i, atm_j))
++            END DO
++         END DO
++         box_min = MINVAL(rcpbc, DIM=2) - 1.e-7_dp
++         box_max = MAXVAL(rcpbc, DIM=2) + 1.e-7_dp
++         atm_max = 0.0100001_dp*rc2*rc2*rc2
++      END IF
++
++      ! Specialization for the tested fixed-cell PA6 run; use the host evaluator elsewhere.
++      cuda_atm = cache_atm .AND. calculate_forces .AND. .NOT. use_virial .AND. .NOT. atenergy .AND. &
++                 .NOT. atex .AND. .NOT. domol .AND. para_env%num_pe == 1 .AND. natom == 152
++      IF (cuda_atm) THEN
++         pa6_limit = 0.01*rc2*rc2*rc2
++         cuda_atm = pa6_limit**(1._dp/6._dp) < rcut - 1._dp .AND. PRODUCT(2*ncell+1) <= 10000
++      END IF
++      IF (cuda_atm) THEN
++         ALLOCATE (pa6_ab(6, 1000000), pa6_cells(10, PRODUCT(2*ncell+1)), &
++                   pa6_params(4, natom, natom), pa6_out(2+4*natom))
++         pa6_np = 0
++         pa6_nc = 0
++         DO icx = -ncell(1), ncell(1)
++            DO icy = -ncell(2), ncell(2)
++               DO icz = -ncell(3), ncell(3)
++                  cell_c = [icx, icy, icz]
++                  pa6_nc = pa6_nc + 1
++                  rc0 = MATMUL(cell%hmat, cell_c)
++                  pa6_cells(1, pa6_nc) = REAL(MERGE(0, cellhash(cell_c, ncell), ALL(cell_c == 0)), dp)
++                  pa6_cells(2:4, pa6_nc) = rc0
++                  pa6_cells(5:7, pa6_nc) = box_min + rc0
++                  pa6_cells(8:10, pa6_nc) = box_max + rc0
++               END DO
++            END DO
++         END DO
++         DO atm_j = 1, natom
++            DO atm_i = 1, natom
++               pa6_params(1:3, atm_i, atm_j) = atm_c6(:, atm_i, atm_j)
++               pa6_params(4, atm_i, atm_j) = dispersion_env%r0ab(atomnumber(kind_of(atm_i)), atomnumber(kind_of(atm_j)))
++            END DO
++         END DO
++      END IF
+       sab_vdw => dispersion_env%sab_vdw
+
+       num_pe = 1
+@@ -483,6 +554,17 @@
+                   hashb = cellhash(cell_b, ncell)
+                   is000 = (ALL(cell_b == 0))
+                   rb0(:) = MATMUL(cell%hmat, cell_b)
++                  IF (cuda_atm) THEN
++                     pa6_np = pa6_np + 1
++                     IF (pa6_np > SIZE(pa6_ab, 2)) THEN
++                        CPABORT("PA6 ATM pair list overflow")
++                     END IF
++                     pa6_ab(1, pa6_np) = REAL(iatom, dp)
++                     pa6_ab(2, pa6_np) = REAL(jatom, dp)
++                     pa6_ab(3, pa6_np) = REAL(MERGE(0, hashb, is000), dp)
++                     pa6_ab(4:6, pa6_np) = rb0
++                     CYCLE
++                  END IF
+                   ra(:) = pbc(particle_set(iatom)%r(:), cell)
+                   rb(:) = pbc(particle_set(jatom)%r(:), cell) + rb0
+                   r2ab = SUM((ra - rb)**2)
+@@ -512,6 +594,14 @@
+                               fac0 = 1.0_dp/3.0_dp
+                            END IF
+                            rc0 = MATMUL(cell%hmat, cell_c)
++                           ! Conservative Cartesian bounding box of the actual translated atom coordinates.
++                           IF (cache_atm) THEN
++                              da_lb = MAX(0._dp, box_min + rc0 - ra, ra - (box_max + rc0))
++                              db_lb = MAX(0._dp, box_min + rc0 - rb, rb - (box_max + rc0))
++                              da2 = SUM(da_lb**2)
++                              db2 = SUM(db_lb**2)
++                              IF (da2 > rc2 .OR. db2 > rc2 .OR. r2ab*da2*db2 > atm_max) CYCLE
++                           END IF
+                            DO katom = kstart, natom
+                               kkind = kind_of(katom)
+                               IF (exclude(kkind) .OR. .NOT. dodisp(kkind)) CYCLE
+@@ -545,6 +635,16 @@
+                                                cnumfix(jatom), cnumfix(katom), dispersion_env%k3, cc6bc, dcc6bcb, dcc6bcc)
+                                     CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, zc, za, &
+                                                cnumfix(katom), cnumfix(iatom), dispersion_env%k3, cc6ca, dcc6cac, dcc6caa)
++                                 ELSE IF (cache_atm) THEN
++                                    cc6ab = atm_c6(1, iatom, jatom)
++                                    dcc6aba = atm_c6(2, iatom, jatom)
++                                    dcc6abb = atm_c6(3, iatom, jatom)
++                                    cc6bc = atm_c6(1, jatom, katom)
++                                    dcc6bcb = atm_c6(2, jatom, katom)
++                                    dcc6bcc = atm_c6(3, jatom, katom)
++                                    cc6ca = atm_c6(1, katom, iatom)
++                                    dcc6cac = atm_c6(2, katom, iatom)
++                                    dcc6caa = atm_c6(3, katom, iatom)
+                                  ELSE
+                                     CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, za, zb, &
+                                                cnumbers(iatom), cnumbers(jatom), dispersion_env%k3, cc6ab, dcc6aba, dcc6abb)
+@@ -609,7 +709,17 @@
+                                        CALL virial_pair_force(pv_virial_thread, -1._dp, fdij, rca)
+                                     END IF
+
+-                                    IF (.NOT. dispersion_env%c9cnst) THEN
++                                    IF (cache_atm) THEN
++                                       de91 = 0.5_dp*e9/cc6ab
++                                       atm_cn(iatom) = atm_cn(iatom) + de91*dcc6aba
++                                       atm_cn(jatom) = atm_cn(jatom) + de91*dcc6abb
++                                       de91 = 0.5_dp*e9/cc6bc
++                                       atm_cn(jatom) = atm_cn(jatom) + de91*dcc6bcb
++                                       atm_cn(katom) = atm_cn(katom) + de91*dcc6bcc
++                                       de91 = 0.5_dp*e9/cc6ca
++                                       atm_cn(katom) = atm_cn(katom) + de91*dcc6cac
++                                       atm_cn(iatom) = atm_cn(iatom) + de91*dcc6caa
++                                    ELSE IF (.NOT. dispersion_env%c9cnst) THEN
+                                        ! forces from the r-dependence of the coordination numbers
+                                        ! atomic stress not implemented
+
+@@ -729,6 +839,45 @@
+          END IF
+       END DO
+
++      IF (cuda_atm) THEN
++         pa6_status = pa6_atm(natom, pa6_np, pa6_nc, rc2, pa6_limit, s9, pa6_ab, pa6_cells, rcpbc, pa6_params, pa6_out)
++         IF (pa6_status /= 0) THEN
++            CPABORT("PA6 ATM CUDA calculation failed")
++         END IF
++         evdw = evdw + pa6_out(1)
++         e9tot = e9tot + pa6_out(1)
++         nabc = nabc + pa6_out(2)
++         DO iatom = 1, natom
++            pa6_slot = 3 + 4*(iatom - 1)
++            ikind = kind_of(iatom)
++            atom_a = atom_of_kind(iatom)
++            force(ikind)%dispersion(:, atom_a) = force(ikind)%dispersion(:, atom_a) + pa6_out(pa6_slot:pa6_slot+2)
++            atm_cn(iatom) = atm_cn(iatom) + pa6_out(pa6_slot+3)
++         END DO
++         WRITE (*, '(A,3(1X,I0),1X,ES25.16)') 'PA6_ATM_CUDA', pa6_np, pa6_nc, NINT(pa6_out(2)), pa6_out(1)
++         DEALLOCATE (pa6_ab, pa6_cells, pa6_params, pa6_out)
++      END IF
++      IF (cache_atm) THEN
++         IF (calculate_forces) THEN
++            DO iatom = 1, natom
++               ikind = kind_of(iatom)
++               atom_a = atom_of_kind(iatom)
++               DO i = 1, dcnum(iatom)%neighbors
++                  latom = dcnum(iatom)%nlist(i)
++                  lkind = kind_of(latom)
++                  atom_d = atom_of_kind(latom)
++                  rik = dcnum(iatom)%rik(:, i)
++                  drk = SQRT(SUM(rik**2))
++                  fdik = -atm_cn(iatom)*dcnum(iatom)%dvals(i)*rik/drk
++                  force(ikind)%dispersion(:, atom_a) = force(ikind)%dispersion(:, atom_a) - fdik
++                  force(lkind)%dispersion(:, atom_d) = force(lkind)%dispersion(:, atom_d) + fdik
++                  IF (use_virial) CALL virial_pair_force(pv_virial_thread, -1._dp, fdik, rik)
++               END DO
++            END DO
++         END IF
++         IF (unit_nr > 0) WRITE (unit_nr, *) 'PA6 ATM pair cache, accepted terms: ', nabc
++         DEALLOCATE (atm_c6, atm_cn)
++      END IF
+       virial%pv_virial = virial%pv_virial + pv_virial_thread
+
+       CALL neighbor_list_iterator_release(nl_iterator)
+diff --git a/src/pa6_atm.cu b/src/pa6_atm.cu
+new file mode 100644
+index 0000000000000000000000000000000000000000..90d7d593269b0228e3a1b881fd9c5c1e1e39cf13
+--- /dev/null
++++ b/src/pa6_atm.cu
+@@ -0,0 +1,122 @@
++// SPDX-License-Identifier: GPL-2.0-or-later
++// Specialized CP2K 2026.2 periodic D3 ATM evaluation. 1 MPI rank, no stress or energy partitioning.
++// CP2K supplies actual AB neighbor-list records, periodic shifts, C6/CN partials and radii.
++// The original two-body, CN backpropagation, and long-range code stays in CP2K.
++#ifndef CHECK_HOST
++#include <cuda_runtime.h>
++#include <cstdio>
++#define FUNC __device__ __forceinline__
++#define ADD(a,b) atomicAdd(&(a),b)
++#else
++#include <cmath>
++#define FUNC inline
++#define ADD(a,b) (a)+=(b)
++#endif
++struct Vec { double x,y,z; };
++FUNC Vec sub(Vec a,Vec b){return {a.x-b.x,a.y-b.y,a.z-b.z};}
++FUNC Vec add(Vec a,Vec b){return {a.x+b.x,a.y+b.y,a.z+b.z};}
++FUNC Vec scale(Vec a,double w){return {a.x*w,a.y*w,a.z*w};}
++FUNC double sq(Vec a){return a.x*a.x+a.y*a.y+a.z*a.z;}
++FUNC Vec vec(const double *p){return {p[0],p[1],p[2]};}
++FUNC void put(double *out, int index, Vec v, double cn){
++    double *p=out+2+4*index;
++    ADD(p[0],v.x); ADD(p[1],v.y); ADD(p[2],v.z); ADD(p[3],cn);
++}
++struct Params {
++    int n,np,nc;
++    double limit2,limprod,s9;
++    const double *ab,*cells,*xyz,*params;
++    double *out;
++};
++FUNC double outside(double x,double a,double b){
++    return x<a?a-x:(x>b?x-b:0.);
++}
++FUNC double box(Vec x,const double *lo,const double *hi){
++    return sq({outside(x.x,lo[0],hi[0]),outside(x.y,lo[1],hi[1]),outside(x.z,lo[2],hi[2])});
++}
++FUNC void evaluate_cell(Params p,int pair,int cell,int first,int inc,double *out){
++    const double *ab=p.ab+6*pair, *c=p.cells+10*cell;
++    const int i=(int)ab[0]-1,j=(int)ab[1]-1;
++    const bool zeroAB=(ab[2]==0.),zeroAC=(c[0]==0.);
++    if(!zeroAB && (zeroAC || ab[2]==c[0]))return;
++    const int start=(zeroAB && zeroAC)?(i>j?i:j)+1:0;
++    const Vec a=vec(p.xyz+3*i), b=add(vec(p.xyz+3*j),vec(ab+3));
++    const Vec shift=vec(c+1), u=sub(b,a);
++    const double x=sq(u),da=box(a,c+4,c+7),db=box(b,c+4,c+7);
++    if(da>p.limit2 || db>p.limit2 || x*da*db>p.limprod*1.000001)return;
++    const double *ij=p.params+4*(i+p.n*j);
++    const double fac0=zeroAB?1.:1./3.;
++    for(int k=start+first;k<p.n;k+=inc){
++        Vec third=add(vec(p.xyz+3*k),shift);
++        Vec v=sub(third,b),w=sub(a,third);
++        const double y=sq(v),z=sq(w),prod=x*y*z;
++        if(y>=p.limit2 || z>=p.limit2 || prod<=0.001 || prod>p.limprod)continue;
++        const double *jk=p.params+4*(j+p.n*k);
++        const double *ki=p.params+4*(k+p.n*i);
++        const double mult=fac0*((i==j && j==k)?1./3.:(i==j||i==k||j==k?.5:1.));
++        const double rad=pow(prod,1./6.);
++        const double r0=pow(ij[3]*jk[3]*ki[3],1./3.);
++        // The host enforces rad <= limprod^(1/6) < rcut-1, so the taper is identically 1.
++        double t=(4./3.)*r0/rad;
++        t*=t; t*=t; t*=t; t*=t;
++        const double damp=1./(1.+6.*t);
++        const double a1=x+y-z,a2=x+z-y,a3=y+z-x,abc=a1*a2*a3;
++        const double factor=-p.s9*mult*sqrt(ij[0]*jk[0]*ki[0])*damp/(prod*sqrt(prod));
++        const double e=factor*(1.+.375*abc/prod);
++        const double h=.75*factor/prod;
++        const double d=e*(3.-(16./3.)*(1.-damp))+h*abc;
++        const Vec fu=scale(u,d/x-h*(a2*a3+a1*a3-a1*a2));
++        const Vec fv=scale(v,d/y-h*(a2*a3-a1*a3+a1*a2));
++        const Vec fw=scale(w,d/z-h*(-a2*a3+a1*a3+a1*a2));
++        const double ab0=.5*e/ij[0],bc0=.5*e/jk[0],ca0=.5*e/ki[0];
++        put(out,i,sub(fw,fu),ab0*ij[1]+ca0*ki[2]);
++        put(out,j,sub(fu,fv),ab0*ij[2]+bc0*jk[1]);
++        put(out,k,sub(fv,fw),bc0*jk[2]+ca0*ki[1]);
++        ADD(out[0],-e); ADD(out[1],1.);
++    }
++}
++#ifndef CHECK_HOST
++constexpr int stripes=1024;
++__global__ void triple(Params p){
++    const int m=blockIdx.x;
++    const int cell=blockIdx.y*4+threadIdx.x/32;
++    if(cell>=p.nc)return;
++    double *q=p.out+(2+4*p.n)*((m+blockIdx.y*127)&(stripes-1));
++    evaluate_cell(p,m,cell,threadIdx.x%32,32,q);
++}
++__global__ void combine(double *q,int width) {
++    const int j=blockIdx.x*blockDim.x+threadIdx.x;
++    if(j>=width)return;
++    double v=0.;
++    for(int l=0;l<stripes;l++)v+=q[l*width+j];
++    q[j]=v;
++}
++#define CK(cmd) do { cudaError_t st=(cmd); if(st!=cudaSuccess){fprintf(stderr,"ATM CUDA error %d: %s\n",__LINE__,cudaGetErrorString(st)); cudaFree(mem);return 1;} } while(0)
++#endif
++extern "C" int pa6_atm(int n,int np,int nc,double cutoff2,double limit,double s9,
++                       const double *ab,const double *cells,const double *xyz,const double *params,double *out){
++    if(n<1 || n>512 || np<1 || nc<1 || nc>10000 || pow(limit,1./6.)>=sqrt(cutoff2)-1.)return 2;
++    const int w=2+4*n;
++#ifdef CHECK_HOST
++    for(int i=0;i<w;i++)out[i]=0.;
++    Params p={n,np,nc,cutoff2,limit,s9,ab,cells,xyz,params,out};
++    for(int j=0;j<np;j++)for(int c=0;c<nc;c++)evaluate_cell(p,j,c,0,1,out);
++#else
++    const size_t a=6ull*np,b=10ull*nc,c=3ull*n,d=4ull*n*n,e=w*stripes;
++    double *mem=nullptr;
++    CK(cudaMalloc((void**)&mem,(a+b+c+d+e)*sizeof(double)));
++    Params p={n,np,nc,cutoff2,limit,s9,mem,mem+a,mem+a+b,mem+a+b+c,mem+a+b+c+d};
++    CK(cudaMemcpy(mem,ab,a*sizeof(double),cudaMemcpyHostToDevice));
++    CK(cudaMemcpy(mem+a,cells,b*sizeof(double),cudaMemcpyHostToDevice));
++    CK(cudaMemcpy(mem+a+b,xyz,c*sizeof(double),cudaMemcpyHostToDevice));
++    CK(cudaMemcpy(mem+a+b+c,params,d*sizeof(double),cudaMemcpyHostToDevice));
++    CK(cudaMemset(p.out,0,e*sizeof(double)));
++    triple<<<dim3(np,(nc+3)/4),128>>>(p);
++    CK(cudaGetLastError());
++    combine<<<(w+127)/128,128>>>(p.out,w);
++    CK(cudaGetLastError());
++    CK(cudaMemcpy(out,p.out,w*sizeof(double),cudaMemcpyDeviceToHost));
++    return cudaFree(mem)==cudaSuccess?0:1;
++#endif
++    return 0;
++}

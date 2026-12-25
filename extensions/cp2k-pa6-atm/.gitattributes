@@ -1,0 +1,4 @@
+*.patch text eol=lf
+*.cu text eol=lf
+*.json text eol=lf
+COPYING text eol=lf

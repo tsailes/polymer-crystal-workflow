@@ -1,0 +1,133 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 075f91973c0813684ee791ecba2a95967b4a464d..df6ad87e70e973c0c47c2e98cf1d6e353991c7b7 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1006,6 +1006,7 @@
+ include(GNUInstallDirs)
+
+ # subdirectories
++set(CP2K_DBCSR_USE_CPU_ONLY ON)
+ add_subdirectory(src)
+
+ get_target_property(CP2K_LIBS cp2k_link_libs INTERFACE_LINK_LIBRARIES)
+diff --git a/src/qs_dispersion_d3.F b/src/qs_dispersion_d3.F
+index 83f2a1ed5de12f2e46c83e15af5c4b8b2e8560b1..dc28edd93b176d60c8f3c4b3a5b79a59bad3466d 100644
+--- a/src/qs_dispersion_d3.F
++++ b/src/qs_dispersion_d3.F
+@@ -86,6 +86,10 @@
+
+       CHARACTER(LEN=*), PARAMETER :: routineN = 'calculate_dispersion_d3_pairpot'
+
++      LOGICAL :: cache_atm
++      REAL(KIND=dp), ALLOCATABLE :: atm_c6(:, :, :), atm_cn(:)
++      REAL(KIND=dp) :: box_min(3), box_max(3), da_lb(3), db_lb(3), da2, db2, atm_max
++      INTEGER :: atm_i, atm_j
+       INTEGER :: atom_a, atom_b, atom_c, atom_d, handle, hashb, hashc, i, ia, iat, iatom, icx, &
+          icy, icz, idmp, ikind, ilist, imol, jatom, jkind, katom, kkind, kstart, latom, lkind, &
+          max_elem, maxc, mepos, na, natom, nb, nc, nkind, num_pe, za, zb, zc
+@@ -332,6 +336,26 @@
+                WRITE (unit_nr, *)
+             END IF
+          END IF
++      END IF
++
++      ! A bounded cache, rebuilt every call. No changes to fixed-CN or excluded kinds.
++      cache_atm = dispersion_env%doabc .AND. .NOT. dispersion_env%c9cnst .AND. &
++                  natom <= 512 .AND. natom > 0 .AND. ALL(dodisp) .AND. .NOT. ANY(exclude) .AND. &
++                  dispersion_env%nd3_exclude_pair == 0 .AND. ALL(atomnumber > 0) .AND. ALL(atomnumber <= max_elem)
++      IF (cache_atm) THEN
++         ALLOCATE (atm_c6(3, natom, natom), atm_cn(natom))
++         atm_cn = 0._dp
++         DO atm_j = 1, natom
++            DO atm_i = 1, natom
++               CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, &
++                          atomnumber(kind_of(atm_i)), atomnumber(kind_of(atm_j)), &
++                          cnumbers(atm_i), cnumbers(atm_j), dispersion_env%k3, &
++                          atm_c6(1, atm_i, atm_j), atm_c6(2, atm_i, atm_j), atm_c6(3, atm_i, atm_j))
++            END DO
++         END DO
++         box_min = MINVAL(rcpbc, DIM=2) - 1.e-7_dp
++         box_max = MAXVAL(rcpbc, DIM=2) + 1.e-7_dp
++         atm_max = 0.0100001_dp*rc2*rc2*rc2
+       END IF
+
+       sab_vdw => dispersion_env%sab_vdw
+@@ -512,6 +536,14 @@
+                               fac0 = 1.0_dp/3.0_dp
+                            END IF
+                            rc0 = MATMUL(cell%hmat, cell_c)
++                           ! Conservative Cartesian bounding box of the actual translated atom coordinates.
++                           IF (cache_atm) THEN
++                              da_lb = MAX(0._dp, box_min + rc0 - ra, ra - (box_max + rc0))
++                              db_lb = MAX(0._dp, box_min + rc0 - rb, rb - (box_max + rc0))
++                              da2 = SUM(da_lb**2)
++                              db2 = SUM(db_lb**2)
++                              IF (da2 > rc2 .OR. db2 > rc2 .OR. r2ab*da2*db2 > atm_max) CYCLE
++                           END IF
+                            DO katom = kstart, natom
+                               kkind = kind_of(katom)
+                               IF (exclude(kkind) .OR. .NOT. dodisp(kkind)) CYCLE
+@@ -545,6 +577,16 @@
+                                                cnumfix(jatom), cnumfix(katom), dispersion_env%k3, cc6bc, dcc6bcb, dcc6bcc)
+                                     CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, zc, za, &
+                                                cnumfix(katom), cnumfix(iatom), dispersion_env%k3, cc6ca, dcc6cac, dcc6caa)
++                                 ELSE IF (cache_atm) THEN
++                                    cc6ab = atm_c6(1, iatom, jatom)
++                                    dcc6aba = atm_c6(2, iatom, jatom)
++                                    dcc6abb = atm_c6(3, iatom, jatom)
++                                    cc6bc = atm_c6(1, jatom, katom)
++                                    dcc6bcb = atm_c6(2, jatom, katom)
++                                    dcc6bcc = atm_c6(3, jatom, katom)
++                                    cc6ca = atm_c6(1, katom, iatom)
++                                    dcc6cac = atm_c6(2, katom, iatom)
++                                    dcc6caa = atm_c6(3, katom, iatom)
+                                  ELSE
+                                     CALL getc6(maxc, max_elem, dispersion_env%c6ab, dispersion_env%maxci, za, zb, &
+                                                cnumbers(iatom), cnumbers(jatom), dispersion_env%k3, cc6ab, dcc6aba, dcc6abb)
+@@ -609,7 +651,17 @@
+                                        CALL virial_pair_force(pv_virial_thread, -1._dp, fdij, rca)
+                                     END IF
+
+-                                    IF (.NOT. dispersion_env%c9cnst) THEN
++                                    IF (cache_atm) THEN
++                                       de91 = 0.5_dp*e9/cc6ab
++                                       atm_cn(iatom) = atm_cn(iatom) + de91*dcc6aba
++                                       atm_cn(jatom) = atm_cn(jatom) + de91*dcc6abb
++                                       de91 = 0.5_dp*e9/cc6bc
++                                       atm_cn(jatom) = atm_cn(jatom) + de91*dcc6bcb
++                                       atm_cn(katom) = atm_cn(katom) + de91*dcc6bcc
++                                       de91 = 0.5_dp*e9/cc6ca
++                                       atm_cn(katom) = atm_cn(katom) + de91*dcc6cac
++                                       atm_cn(iatom) = atm_cn(iatom) + de91*dcc6caa
++                                    ELSE IF (.NOT. dispersion_env%c9cnst) THEN
+                                        ! forces from the r-dependence of the coordination numbers
+                                        ! atomic stress not implemented
+
+@@ -729,6 +781,27 @@
+          END IF
+       END DO
+
++      IF (cache_atm) THEN
++         IF (calculate_forces) THEN
++            DO iatom = 1, natom
++               ikind = kind_of(iatom)
++               atom_a = atom_of_kind(iatom)
++               DO i = 1, dcnum(iatom)%neighbors
++                  latom = dcnum(iatom)%nlist(i)
++                  lkind = kind_of(latom)
++                  atom_d = atom_of_kind(latom)
++                  rik = dcnum(iatom)%rik(:, i)
++                  drk = SQRT(SUM(rik**2))
++                  fdik = -atm_cn(iatom)*dcnum(iatom)%dvals(i)*rik/drk
++                  force(ikind)%dispersion(:, atom_a) = force(ikind)%dispersion(:, atom_a) - fdik
++                  force(lkind)%dispersion(:, atom_d) = force(lkind)%dispersion(:, atom_d) + fdik
++                  IF (use_virial) CALL virial_pair_force(pv_virial_thread, -1._dp, fdik, rik)
++               END DO
++            END DO
++         END IF
++         IF (unit_nr > 0) WRITE (unit_nr, *) 'PA6 ATM pair cache, accepted terms: ', nabc
++         DEALLOCATE (atm_c6, atm_cn)
++      END IF
+       virial%pv_virial = virial%pv_virial + pv_virial_thread
+
+       CALL neighbor_list_iterator_release(nl_iterator)

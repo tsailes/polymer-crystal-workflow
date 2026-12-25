@@ -1,0 +1,22 @@
+{
+  "upstream": "67b5da876dd6a76b8b021d5a04d1c81ba79a4c50",
+  "base": {
+    "CMakeLists.txt": "147aaf86596e26e39ce857b62b357f241b59b894b02c5f2dc47476ba58c860b5",
+    "src/CMakeLists.txt": "6f95a743974942ef15f898480ea46d60954a5e640d6b7206cfc056c664573573",
+    "src/grid/cpu/grid_cpu_collint.h": "4ce8ac08206d02e31edc022848042fe8155ae48ea7510b97d3d8e06919e5a98f",
+    "src/qs_dispersion_d3.F": "447982f6ff48157367fde23cb24af58d21b0728a5b0c75ec77923544c02c2f66"
+  },
+  "pa6-atm-cuda": {
+    "CMakeLists.txt": "fdedf3478a0b6f56f1341024b2524a8069b09760184d434274c4f23e698bd5e3",
+    "src/CMakeLists.txt": "60f1a593670cc22e33135904bc0cfb902b857575ddb217b8dc83d8e6bd6452b4",
+    "src/grid/cpu/grid_cpu_collint.h": "4ce8ac08206d02e31edc022848042fe8155ae48ea7510b97d3d8e06919e5a98f",
+    "src/pa6_atm.cu": "6c2ebaa8484b2b8f61730190388704594633cc691c4b45d9e449ba64bb0f81f1",
+    "src/qs_dispersion_d3.F": "a4e00a282f616ecab4796455603f54fa4e9fefa32fe47aa87baddaace82e9889"
+  },
+  "cache-only": {
+    "CMakeLists.txt": "fdedf3478a0b6f56f1341024b2524a8069b09760184d434274c4f23e698bd5e3",
+    "src/CMakeLists.txt": "6f95a743974942ef15f898480ea46d60954a5e640d6b7206cfc056c664573573",
+    "src/grid/cpu/grid_cpu_collint.h": "4ce8ac08206d02e31edc022848042fe8155ae48ea7510b97d3d8e06919e5a98f",
+    "src/qs_dispersion_d3.F": "68a7d6cee4b3a0e1fd873ecd8e0fae97a90ad38c9b850b78d16493f77196e32d"
+  }
+}
